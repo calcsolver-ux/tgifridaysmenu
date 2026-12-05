@@ -3,7 +3,7 @@ import type { Post } from "@/data/types";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { RenderSections } from "@/components/ContentBlocks";
 import Faq from "@/components/Faq";
-import DishImage from "@/components/DishImage";
+import { AVAILABLE_BLOG_PHOTOS, BlogImage } from "@/components/DishImage";
 import JsonLd, { breadcrumbJsonLd, articleJsonLd } from "@/components/JsonLd";
 import { SITE } from "@/data/site";
 
@@ -29,9 +29,11 @@ export default function PostPage({ post }: { post: Post }) {
       <Breadcrumbs
         items={[{ label: "Home", href: "/" }, { label: "Blog", href: "/blog" }, { label: post.title }]}
       />
-      <div className="mt-6 overflow-hidden rounded-xl border border-border">
-        <DishImage slug={`blog-${post.slug}`} name={post.title} variant="card" />
-      </div>
+      {AVAILABLE_BLOG_PHOTOS.has(post.slug) && (
+        <div className="mt-6 overflow-hidden rounded-xl border border-border">
+          <BlogImage slug={post.slug} name={post.title} />
+        </div>
+      )}
       <h1 className="mt-6 text-4xl font-extrabold leading-tight text-ink">{post.title}</h1>
       <p className="mt-3 text-sm text-muted">
         Published {post.datePublished} · Updated {post.dateModified} · Information checked: November 2026 · Market:

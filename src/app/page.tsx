@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { CATEGORIES, DISHES, dishesByCategory, getDish } from "@/data/menu";
 import { dishMinPrice, formatPrice } from "@/lib/format";
 import { SITE } from "@/data/site";
@@ -119,16 +120,15 @@ export default function Home() {
           </div>
 
           <div className="relative">
-            <div className="flex aspect-[4/5] max-h-[510px] w-full flex-col items-center justify-center gap-3 rounded-2xl bg-surface px-6 text-center">
-              <span className="inline-flex h-16 w-16 items-center justify-center rounded-full bg-brand-soft text-brand">
-                <Flame className="h-9 w-9" />
-              </span>
-              <p className="text-lg font-bold text-ink">Signature Whiskey-Glaze Burger</p>
-              <p className="max-w-sm text-sm leading-relaxed text-muted">
-                A glossy burger photo goes here. Our own food photography is being prepared — every dish photo on this
-                site will be an original, never a copied picture.
-              </p>
-            </div>
+            <Image
+              src="/images/hero/burger-hero.webp"
+              alt="Signature Whiskey-Glaze Burger"
+              width={1280}
+              height={1920}
+              priority
+              sizes="(max-width: 1024px) 100vw, 560px"
+              className="aspect-[4/5] max-h-[510px] w-full rounded-2xl object-cover"
+            />
             {mostViewed && (
               <Link
                 href={`/apps/${mostViewed.slug}`}

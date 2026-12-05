@@ -8,10 +8,58 @@ import { Flame } from "./FlameLogo";
  * When a real photo is added to /public/images/dishes/<slug>.webp, add the
  * slug to AVAILABLE_PHOTOS and this component switches to next/image.
  */
-export const AVAILABLE_PHOTOS: ReadonlySet<string> = new Set<string>([]);
+export const AVAILABLE_PHOTOS: ReadonlySet<string> = new Set<string>([
+  "boneless-wings",
+  "mozzarella-sticks",
+  "wing-bites",
+]);
 
 export function dishPhotoExists(slug: string): boolean {
   return AVAILABLE_PHOTOS.has(slug);
+}
+
+/** Category intro photos: /images/categories/<slug>.webp (1200x800). */
+export const AVAILABLE_CATEGORY_PHOTOS: ReadonlySet<string> = new Set<string>([]);
+
+/** Blog post heroes: /images/blog/<slug>.webp (1600x900). */
+export const AVAILABLE_BLOG_PHOTOS: ReadonlySet<string> = new Set<string>([]);
+
+export function CategoryImage({
+  slug,
+  name,
+  fallbackSlug,
+}: {
+  slug: string;
+  name: string;
+  fallbackSlug: string;
+}) {
+  if (AVAILABLE_CATEGORY_PHOTOS.has(slug)) {
+    return (
+      <Image
+        src={`/images/categories/${slug}.webp`}
+        alt={name}
+        width={1200}
+        height={800}
+        sizes="(max-width: 1024px) 100vw, 400px"
+        className="aspect-[3/2] w-full object-cover"
+      />
+    );
+  }
+  return <DishImage slug={fallbackSlug} name={name} variant="card" />;
+}
+
+export function BlogImage({ slug, name }: { slug: string; name: string }) {
+  if (!AVAILABLE_BLOG_PHOTOS.has(slug)) return null;
+  return (
+    <Image
+      src={`/images/blog/${slug}.webp`}
+      alt={name}
+      width={1600}
+      height={900}
+      sizes="(max-width: 768px) 100vw, 768px"
+      className="aspect-[16/9] w-full rounded-xl object-cover"
+    />
+  );
 }
 
 interface DishImageProps {

@@ -6,7 +6,7 @@ import { Flame } from "@/components/FlameLogo";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PriceNote from "@/components/PriceNote";
 import { DishCardHorizontal } from "@/components/DishCard";
-import DishImage from "@/components/DishImage";
+import DishImage, { CategoryImage } from "@/components/DishImage";
 import Faq from "@/components/Faq";
 import JsonLd, { breadcrumbJsonLd, itemListJsonLd } from "@/components/JsonLd";
 import { SITE } from "@/data/site";
@@ -119,7 +119,7 @@ export default function CategoryPage({ slug }: { slug: string }) {
         <aside className="lg:sticky lg:top-32 lg:self-start">
           <div className="space-y-6">
             <div className="overflow-hidden rounded-xl border border-border bg-white">
-              <DishImage slug={dishes[0]?.slug ?? "placeholder"} name={meta.name} variant="card" />
+              <CategoryImage slug={slug} name={meta.name} fallbackSlug={dishes[0]?.slug ?? "placeholder"} />
               <div className="p-4">
                 <h2 className="text-sm font-bold uppercase tracking-wider text-muted">Quick Facts</h2>
                 <dl className="mt-2 space-y-1 text-sm">

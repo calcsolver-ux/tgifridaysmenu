@@ -3,19 +3,19 @@
 All photos are placeholders until real, original photos are produced (see spec 05-IMAGE-PLAN.md). Never copy a photo from the competitor site. One line per missing file — remove the line when the photo lands.
 
 ## Hero (1)
-- [ ] /images/hero/burger-hero.webp
+- [x] /images/hero/burger-hero.webp
 
 ## Dish photos (108)
-- [ ] /images/dishes/wing-bites.webp
+- [x] /images/dishes/wing-bites.webp
 - [ ] /images/dishes/chicken-finger-bites.webp
 - [ ] /images/dishes/slider-bites.webp
 - [ ] /images/dishes/korean-rib-bites.webp
 - [ ] /images/dishes/all-star-platter.webp
 - [ ] /images/dishes/captain-s-platter.webp
 - [ ] /images/dishes/classic-fridaystm-combo.webp
-- [ ] /images/dishes/mozzarella-sticks.webp
+- [x] /images/dishes/mozzarella-sticks.webp
 - [ ] /images/dishes/fridaystm-signature-whiskey-glaze-sampler.webp
-- [ ] /images/dishes/boneless-wings.webp
+- [x] /images/dishes/boneless-wings.webp
 - [ ] /images/dishes/pretzel-bites.webp
 - [ ] /images/dishes/fridays-feast-pick-2.webp
 - [ ] /images/dishes/fridays-feast-pick-3.webp

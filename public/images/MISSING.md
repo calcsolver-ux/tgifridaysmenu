@@ -130,19 +130,19 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/categories/platters-trays.webp
 
 ## Blog post heroes (13)
-- [ ] /images/blog/tgi-fridays-vegetarian-menu.webp
-- [ ] /images/blog/tgi-fridays-family-meals.webp
-- [ ] /images/blog/tgi-fridays-catering-menu.webp
-- [ ] /images/blog/tgi-fridays-happy-hour-times-deals.webp
-- [ ] /images/blog/tgi-fridays-whiskey-glazed-ribs.webp
-- [ ] /images/blog/tgi-fridays-mozzarella-sticks.webp
-- [ ] /images/blog/tgi-fridays-loaded-potato-skins.webp
-- [ ] /images/blog/tgi-fridays-boneless-wings.webp
-- [ ] /images/blog/lowest-calorie-meals-at-tgi-fridays.webp
-- [ ] /images/blog/does-tgi-fridays-have-a-kids-menu.webp
-- [ ] /images/blog/who-owns-tgi-fridays.webp
-- [ ] /images/blog/what-does-tgi-fridays-mean.webp
-- [ ] /images/blog/what-happened-to-tgi-fridays.webp
+- [x] /images/blog/tgi-fridays-vegetarian-menu.webp
+- [x] /images/blog/tgi-fridays-family-meals.webp
+- [x] /images/blog/tgi-fridays-catering-menu.webp
+- [x] /images/blog/tgi-fridays-happy-hour-times-deals.webp
+- [x] /images/blog/tgi-fridays-whiskey-glazed-ribs.webp
+- [x] /images/blog/tgi-fridays-mozzarella-sticks.webp
+- [x] /images/blog/tgi-fridays-loaded-potato-skins.webp
+- [x] /images/blog/tgi-fridays-boneless-wings.webp
+- [x] /images/blog/lowest-calorie-meals-at-tgi-fridays.webp
+- [x] /images/blog/does-tgi-fridays-have-a-kids-menu.webp
+- [x] /images/blog/who-owns-tgi-fridays.webp
+- [x] /images/blog/what-does-tgi-fridays-mean.webp
+- [x] /images/blog/what-happened-to-tgi-fridays.webp
 
 ## Brand / social (2)
 - [x] /images/og-default.jpg (1200x630)

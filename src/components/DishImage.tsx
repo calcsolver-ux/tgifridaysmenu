@@ -139,7 +139,21 @@ export const AVAILABLE_CATEGORY_PHOTOS: ReadonlySet<string> = new Set<string>([
 ]);
 
 /** Blog post heroes: /images/blog/<slug>.webp (1600x900). */
-export const AVAILABLE_BLOG_PHOTOS: ReadonlySet<string> = new Set<string>([]);
+export const AVAILABLE_BLOG_PHOTOS: ReadonlySet<string> = new Set<string>([
+  "does-tgi-fridays-have-a-kids-menu",
+  "lowest-calorie-meals-at-tgi-fridays",
+  "tgi-fridays-boneless-wings",
+  "tgi-fridays-catering-menu",
+  "tgi-fridays-family-meals",
+  "tgi-fridays-happy-hour-times-deals",
+  "tgi-fridays-loaded-potato-skins",
+  "tgi-fridays-mozzarella-sticks",
+  "tgi-fridays-vegetarian-menu",
+  "tgi-fridays-whiskey-glazed-ribs",
+  "what-does-tgi-fridays-mean",
+  "what-happened-to-tgi-fridays",
+  "who-owns-tgi-fridays",
+]);
 
 export function CategoryImage({
   slug,

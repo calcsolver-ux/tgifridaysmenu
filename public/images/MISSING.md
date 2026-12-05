@@ -37,23 +37,23 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/cheeseburger.webp
 - [x] /images/dishes/truffle-mushroom-burger.webp
 - [x] /images/dishes/chicken-caesar-salad.webp
-- [ ] /images/dishes/kid-s-cheese-sliders.webp
-- [ ] /images/dishes/kid-s-crispy-chicken-fingers.webp
-- [ ] /images/dishes/kid-s-cheddar-mac-cheese.webp
-- [ ] /images/dishes/kid-s-pasta.webp
-- [ ] /images/dishes/kid-s-cup-of-dirt.webp
-- [ ] /images/dishes/kid-s-fried-shrimp.webp
-- [ ] /images/dishes/gooey-butter-cake.webp
-- [ ] /images/dishes/cinnamon-sugar-pretzel-bites.webp
+- [x] /images/dishes/kid-s-cheese-sliders.webp
+- [x] /images/dishes/kid-s-crispy-chicken-fingers.webp
+- [x] /images/dishes/kid-s-cheddar-mac-cheese.webp
+- [x] /images/dishes/kid-s-pasta.webp
+- [x] /images/dishes/kid-s-cup-of-dirt.webp
+- [x] /images/dishes/kid-s-fried-shrimp.webp
+- [x] /images/dishes/gooey-butter-cake.webp
+- [x] /images/dishes/cinnamon-sugar-pretzel-bites.webp
 - [ ] /images/dishes/todo-dessert.webp
 - [ ] /images/dishes/fountain-drink.webp
 - [ ] /images/dishes/dasani-bottled-water.webp
 - [ ] /images/dishes/red-bull-passion-slush.webp
 - [ ] /images/dishes/freshly-brewed-gold-peak-unsweet-black-iced-tea.webp
 - [ ] /images/dishes/strawberry-lemonade-12-gallon-jug.webp
-- [ ] /images/dishes/plain-broccoli.webp
-- [ ] /images/dishes/caesar-side-salad.webp
-- [ ] /images/dishes/house-side-salad.webp
+- [x] /images/dishes/plain-broccoli.webp
+- [x] /images/dishes/caesar-side-salad.webp
+- [x] /images/dishes/house-side-salad.webp
 - [ ] /images/dishes/4-cheese-mac-cheese-party-tray.webp
 - [ ] /images/dishes/slaw-party-tray.webp
 - [ ] /images/dishes/jasmine-rice-party-tray.webp
@@ -104,7 +104,7 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/dishes/freshly-brewed-sweet-iced-tea-1-2-gallon-jug.webp
 - [ ] /images/dishes/signature-slushes.webp
 - [ ] /images/dishes/freshly-brewed-gold-peak-sweet-black-iced-tea.webp
-- [ ] /images/dishes/garlic-butter-broccoli-cheese.webp
+- [x] /images/dishes/garlic-butter-broccoli-cheese.webp
 - [ ] /images/dishes/basket-of-breadsticks.webp
 - [ ] /images/dishes/side-of-sauce.webp
 - [ ] /images/dishes/loaded-mash-potatoes-party-tray.webp

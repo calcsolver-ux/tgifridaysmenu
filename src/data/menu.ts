@@ -231,10 +231,10 @@ export const DISHES: Dish[] = [
     prices: [],
     priceNote: "Price varies by location",
     nutrition: {
-      calories: 310,
+      calories: 610,
       proteinG: 31,
-      carbsG: 33,
-      fatG: 33,
+      carbsG: 43,
+      fatG: 30,
       sodiumMg: 1800,
       note: "8pc plain",
     },

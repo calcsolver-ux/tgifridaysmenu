@@ -11,7 +11,7 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/slider-bites.webp
 - [x] /images/dishes/korean-rib-bites.webp
 - [x] /images/dishes/all-star-platter.webp
-- [ ] /images/dishes/captain-s-platter.webp
+- [x] /images/dishes/captain-s-platter.webp
 - [x] /images/dishes/classic-fridaystm-combo.webp
 - [x] /images/dishes/mozzarella-sticks.webp
 - [x] /images/dishes/fridaystm-signature-whiskey-glaze-sampler.webp
@@ -46,11 +46,11 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/gooey-butter-cake.webp
 - [x] /images/dishes/cinnamon-sugar-pretzel-bites.webp
 - [ ] /images/dishes/todo-dessert.webp
-- [ ] /images/dishes/fountain-drink.webp
-- [ ] /images/dishes/dasani-bottled-water.webp
-- [ ] /images/dishes/red-bull-passion-slush.webp
-- [ ] /images/dishes/freshly-brewed-gold-peak-unsweet-black-iced-tea.webp
-- [ ] /images/dishes/strawberry-lemonade-12-gallon-jug.webp
+- [x] /images/dishes/fountain-drink.webp
+- [x] /images/dishes/dasani-bottled-water.webp
+- [x] /images/dishes/red-bull-passion-slush.webp
+- [x] /images/dishes/freshly-brewed-gold-peak-unsweet-black-iced-tea.webp
+- [x] /images/dishes/strawberry-lemonade-12-gallon-jug.webp
 - [x] /images/dishes/plain-broccoli.webp
 - [x] /images/dishes/caesar-side-salad.webp
 - [x] /images/dishes/house-side-salad.webp
@@ -100,13 +100,13 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/bacon-ranch-chicken-sandwich-meal.webp
 - [x] /images/dishes/boneless-wing-basket.webp
 - [x] /images/dishes/blackened-chicken-alfredo.webp
-- [ ] /images/dishes/freshly-brewed-unsweet-iced-tea-1-2-gallon-jug.webp
-- [ ] /images/dishes/freshly-brewed-sweet-iced-tea-1-2-gallon-jug.webp
-- [ ] /images/dishes/signature-slushes.webp
-- [ ] /images/dishes/freshly-brewed-gold-peak-sweet-black-iced-tea.webp
+- [x] /images/dishes/freshly-brewed-unsweet-iced-tea-1-2-gallon-jug.webp
+- [x] /images/dishes/freshly-brewed-sweet-iced-tea-1-2-gallon-jug.webp
+- [x] /images/dishes/signature-slushes.webp
+- [x] /images/dishes/freshly-brewed-gold-peak-sweet-black-iced-tea.webp
 - [x] /images/dishes/garlic-butter-broccoli-cheese.webp
-- [ ] /images/dishes/basket-of-breadsticks.webp
-- [ ] /images/dishes/side-of-sauce.webp
+- [x] /images/dishes/basket-of-breadsticks.webp
+- [x] /images/dishes/side-of-sauce.webp
 - [ ] /images/dishes/loaded-mash-potatoes-party-tray.webp
 - [ ] /images/dishes/mozzarella-sticks-platter.webp
 - [ ] /images/dishes/fridaystm-whiskey-glaze-sesame-chicken-strips-platter.webp

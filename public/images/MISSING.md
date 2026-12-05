@@ -120,14 +120,14 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/categories/apps.webp
 - [x] /images/categories/hot-off-the-grill.webp
 - [x] /images/categories/mains.webp
-- [ ] /images/categories/burgers-sandwiches.webp
-- [ ] /images/categories/salad-bowls.webp
-- [ ] /images/categories/meal-deals.webp
-- [ ] /images/categories/kids-meals.webp
-- [ ] /images/categories/desserts.webp
-- [ ] /images/categories/drinks.webp
-- [ ] /images/categories/sides.webp
-- [ ] /images/categories/platters-trays.webp
+- [x] /images/categories/burgers-sandwiches.webp
+- [x] /images/categories/salad-bowls.webp
+- [x] /images/categories/meal-deals.webp
+- [x] /images/categories/kids-meals.webp
+- [x] /images/categories/desserts.webp
+- [x] /images/categories/drinks.webp
+- [x] /images/categories/sides.webp
+- [x] /images/categories/platters-trays.webp
 
 ## Blog post heroes (13)
 - [ ] /images/blog/tgi-fridays-vegetarian-menu.webp

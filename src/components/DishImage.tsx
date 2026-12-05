@@ -125,9 +125,17 @@ export function dishPhotoExists(slug: string): boolean {
 /** Category intro photos: /images/categories/<slug>.webp (1200x800). */
 export const AVAILABLE_CATEGORY_PHOTOS: ReadonlySet<string> = new Set<string>([
   "apps",
+  "burgers-sandwiches",
+  "desserts",
+  "drinks",
   "fridays-united",
   "hot-off-the-grill",
+  "kids-meals",
   "mains",
+  "meal-deals",
+  "platters-trays",
+  "salad-bowls",
+  "sides",
 ]);
 
 /** Blog post heroes: /images/blog/<slug>.webp (1600x900). */

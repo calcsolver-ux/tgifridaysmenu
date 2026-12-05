@@ -36,7 +36,7 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/dishes/the-frrib-sandwich.webp
 - [x] /images/dishes/cheeseburger.webp
 - [x] /images/dishes/truffle-mushroom-burger.webp
-- [ ] /images/dishes/chicken-caesar-salad.webp
+- [x] /images/dishes/chicken-caesar-salad.webp
 - [ ] /images/dishes/kid-s-cheese-sliders.webp
 - [ ] /images/dishes/kid-s-crispy-chicken-fingers.webp
 - [ ] /images/dishes/kid-s-cheddar-mac-cheese.webp
@@ -89,17 +89,17 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/dishes/bacon-ranch-chicken-sandwich.webp
 - [x] /images/dishes/bacon-cheeseburger.webp
 - [ ] /images/dishes/texas-bbq-bacon-cheeseburger.webp
-- [ ] /images/dishes/million-dollar-cobb.webp
-- [ ] /images/dishes/thai-mango-salad.webp
-- [ ] /images/dishes/white-cheddar-broccoli-soup.webp
-- [ ] /images/dishes/french-onion-soup.webp
-- [ ] /images/dishes/chicken-bacon-ranch-salad.webp
-- [ ] /images/dishes/6oz-center-cut-sirloin.webp
-- [ ] /images/dishes/grilled-salmon.webp
-- [ ] /images/dishes/cheeseburger-meal.webp
-- [ ] /images/dishes/bacon-ranch-chicken-sandwich-meal.webp
-- [ ] /images/dishes/boneless-wing-basket.webp
-- [ ] /images/dishes/blackened-chicken-alfredo.webp
+- [x] /images/dishes/million-dollar-cobb.webp
+- [x] /images/dishes/thai-mango-salad.webp
+- [x] /images/dishes/white-cheddar-broccoli-soup.webp
+- [x] /images/dishes/french-onion-soup.webp
+- [x] /images/dishes/chicken-bacon-ranch-salad.webp
+- [x] /images/dishes/6oz-center-cut-sirloin.webp
+- [x] /images/dishes/grilled-salmon.webp
+- [x] /images/dishes/cheeseburger-meal.webp
+- [x] /images/dishes/bacon-ranch-chicken-sandwich-meal.webp
+- [x] /images/dishes/boneless-wing-basket.webp
+- [x] /images/dishes/blackened-chicken-alfredo.webp
 - [ ] /images/dishes/freshly-brewed-unsweet-iced-tea-1-2-gallon-jug.webp
 - [ ] /images/dishes/freshly-brewed-sweet-iced-tea-1-2-gallon-jug.webp
 - [ ] /images/dishes/signature-slushes.webp
@@ -145,5 +145,5 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/blog/what-happened-to-tgi-fridays.webp
 
 ## Brand / social (2)
-- [ ] /images/og-default.jpg (1200x630)
+- [x] /images/og-default.jpg (1200x630)
 - [x] /images/logo.svg (done — original flame mark)

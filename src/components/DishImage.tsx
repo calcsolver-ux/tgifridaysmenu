@@ -12,17 +12,25 @@ export const AVAILABLE_PHOTOS: ReadonlySet<string> = new Set<string>([
   "12oz-new-york-strip",
   "8oz-sirloin",
   "all-star-platter",
+  "bacon-cheeseburger",
   "boneless-wings",
+  "cajun-shrimp-chicken-pasta",
+  "cheeseburger",
   "chicken-finger-bites",
   "classic-fridaystm-combo",
+  "crispy-chicken-fingers",
   "dragon-glazed-salmon",
   "fridaystm-big-ribs",
+  "fridaystm-signature-whiskey-glaze-burger",
   "fridaystm-signature-whiskey-glaze-sampler",
+  "fried-shrimp",
   "korean-rib-bites",
   "mozzarella-sticks",
   "pretzel-bites",
+  "sizzling-chicken-shrimp",
   "slider-bites",
   "traditional-wings",
+  "truffle-mushroom-burger",
   "wing-bites",
 ]);
 
@@ -31,7 +39,12 @@ export function dishPhotoExists(slug: string): boolean {
 }
 
 /** Category intro photos: /images/categories/<slug>.webp (1200x800). */
-export const AVAILABLE_CATEGORY_PHOTOS: ReadonlySet<string> = new Set<string>([]);
+export const AVAILABLE_CATEGORY_PHOTOS: ReadonlySet<string> = new Set<string>([
+  "apps",
+  "fridays-united",
+  "hot-off-the-grill",
+  "mains",
+]);
 
 /** Blog post heroes: /images/blog/<slug>.webp (1600x900). */
 export const AVAILABLE_BLOG_PHOTOS: ReadonlySet<string> = new Set<string>([]);

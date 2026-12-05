@@ -26,16 +26,16 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/12oz-new-york-strip.webp
 - [x] /images/dishes/8oz-sirloin.webp
 - [ ] /images/dishes/whiskey-glazed-chicken.webp
-- [ ] /images/dishes/cajun-shrimp-chicken-pasta.webp
-- [ ] /images/dishes/fried-shrimp.webp
-- [ ] /images/dishes/sizzling-chicken-shrimp.webp
+- [x] /images/dishes/cajun-shrimp-chicken-pasta.webp
+- [x] /images/dishes/fried-shrimp.webp
+- [x] /images/dishes/sizzling-chicken-shrimp.webp
 - [ ] /images/dishes/sizzling-chicken-cheese.webp
 - [ ] /images/dishes/fish-chips.webp
-- [ ] /images/dishes/crispy-chicken-fingers.webp
+- [x] /images/dishes/crispy-chicken-fingers.webp
 - [ ] /images/dishes/bruschetta-chicken-pasta.webp
 - [ ] /images/dishes/the-frrib-sandwich.webp
-- [ ] /images/dishes/cheeseburger.webp
-- [ ] /images/dishes/truffle-mushroom-burger.webp
+- [x] /images/dishes/cheeseburger.webp
+- [x] /images/dishes/truffle-mushroom-burger.webp
 - [ ] /images/dishes/chicken-caesar-salad.webp
 - [ ] /images/dishes/kid-s-cheese-sliders.webp
 - [ ] /images/dishes/kid-s-crispy-chicken-fingers.webp
@@ -82,12 +82,12 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/dishes/pan-seared-pot-stickers.webp
 - [ ] /images/dishes/crispy-green-bean-fries.webp
 - [ ] /images/dishes/spinach-artichoke-dip.webp
-- [ ] /images/dishes/fridaystm-signature-whiskey-glaze-burger.webp
+- [x] /images/dishes/fridaystm-signature-whiskey-glaze-burger.webp
 - [ ] /images/dishes/philly-cheesesteak-sandwich.webp
 - [ ] /images/dishes/fridays-crispy-chicken-sandwich.webp
 - [ ] /images/dishes/fridaystm-signature-whiskey-glazed-chicken-sandwich.webp
 - [ ] /images/dishes/bacon-ranch-chicken-sandwich.webp
-- [ ] /images/dishes/bacon-cheeseburger.webp
+- [x] /images/dishes/bacon-cheeseburger.webp
 - [ ] /images/dishes/texas-bbq-bacon-cheeseburger.webp
 - [ ] /images/dishes/million-dollar-cobb.webp
 - [ ] /images/dishes/thai-mango-salad.webp
@@ -116,10 +116,10 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/dishes/fridaystm-house-salad-with-chicken-party-tray.webp
 
 ## Category images (12)
-- [ ] /images/categories/fridays-united.webp
-- [ ] /images/categories/apps.webp
-- [ ] /images/categories/hot-off-the-grill.webp
-- [ ] /images/categories/mains.webp
+- [x] /images/categories/fridays-united.webp
+- [x] /images/categories/apps.webp
+- [x] /images/categories/hot-off-the-grill.webp
+- [x] /images/categories/mains.webp
 - [ ] /images/categories/burgers-sandwiches.webp
 - [ ] /images/categories/salad-bowls.webp
 - [ ] /images/categories/meal-deals.webp

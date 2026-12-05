@@ -9,8 +9,20 @@ import { Flame } from "./FlameLogo";
  * slug to AVAILABLE_PHOTOS and this component switches to next/image.
  */
 export const AVAILABLE_PHOTOS: ReadonlySet<string> = new Set<string>([
+  "12oz-new-york-strip",
+  "8oz-sirloin",
+  "all-star-platter",
   "boneless-wings",
+  "chicken-finger-bites",
+  "classic-fridaystm-combo",
+  "dragon-glazed-salmon",
+  "fridaystm-big-ribs",
+  "fridaystm-signature-whiskey-glaze-sampler",
+  "korean-rib-bites",
   "mozzarella-sticks",
+  "pretzel-bites",
+  "slider-bites",
+  "traditional-wings",
   "wing-bites",
 ]);
 

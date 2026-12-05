@@ -8,3 +8,5 @@ House style (all photos): "Overhead 45-degree food photography of [DISH], on a p
 - mozzarella-sticks.webp: golden fried mozzarella sticks, cheese pull, marinara bowl.
 - boneless-wings.webp: crispy boneless wings in glossy buffalo sauce, ranch bowls beside.
 - og-default.jpg (1200x630): center crop of burger-hero.webp (y 700-1330), JPEG q82.
+- Batch 2 (2026-12-05, 3 parallel workers, 4 images each): Apps — classic-fridaystm-combo, fridaystm-signature-whiskey-glaze-sampler, pretzel-bites, traditional-wings; United — chicken-finger-bites, slider-bites, korean-rib-bites, all-star-platter; Grill — fridaystm-big-ribs, dragon-glazed-salmon, 12oz-new-york-strip, 8oz-sirloin. All 1056x704, q80, ≤104 KB, visually verified (correct dish, no text/logos/people).
+- Note: media tool truncates name stems over ~30 chars (fridaystm-signature-whiskey-glaze-sampler needed a manual rename after normalize). Normalize script now tolerates concurrent runs.

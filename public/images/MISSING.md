@@ -7,24 +7,24 @@ All photos are placeholders until real, original photos are produced (see spec 0
 
 ## Dish photos (108)
 - [x] /images/dishes/wing-bites.webp
-- [ ] /images/dishes/chicken-finger-bites.webp
-- [ ] /images/dishes/slider-bites.webp
-- [ ] /images/dishes/korean-rib-bites.webp
-- [ ] /images/dishes/all-star-platter.webp
+- [x] /images/dishes/chicken-finger-bites.webp
+- [x] /images/dishes/slider-bites.webp
+- [x] /images/dishes/korean-rib-bites.webp
+- [x] /images/dishes/all-star-platter.webp
 - [ ] /images/dishes/captain-s-platter.webp
-- [ ] /images/dishes/classic-fridaystm-combo.webp
+- [x] /images/dishes/classic-fridaystm-combo.webp
 - [x] /images/dishes/mozzarella-sticks.webp
-- [ ] /images/dishes/fridaystm-signature-whiskey-glaze-sampler.webp
+- [x] /images/dishes/fridaystm-signature-whiskey-glaze-sampler.webp
 - [x] /images/dishes/boneless-wings.webp
-- [ ] /images/dishes/pretzel-bites.webp
+- [x] /images/dishes/pretzel-bites.webp
 - [ ] /images/dishes/fridays-feast-pick-2.webp
 - [ ] /images/dishes/fridays-feast-pick-3.webp
 - [ ] /images/dishes/the-classic.webp
-- [ ] /images/dishes/fridaystm-big-ribs.webp
-- [ ] /images/dishes/dragon-glazed-salmon.webp
+- [x] /images/dishes/fridaystm-big-ribs.webp
+- [x] /images/dishes/dragon-glazed-salmon.webp
 - [ ] /images/dishes/salmon-filet.webp
-- [ ] /images/dishes/12oz-new-york-strip.webp
-- [ ] /images/dishes/8oz-sirloin.webp
+- [x] /images/dishes/12oz-new-york-strip.webp
+- [x] /images/dishes/8oz-sirloin.webp
 - [ ] /images/dishes/whiskey-glazed-chicken.webp
 - [ ] /images/dishes/cajun-shrimp-chicken-pasta.webp
 - [ ] /images/dishes/fried-shrimp.webp
@@ -78,7 +78,7 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/dishes/fries-party-tray.webp
 - [ ] /images/dishes/loud-loaded-nachos-platter.webp
 - [ ] /images/dishes/goal-line-platter.webp
-- [ ] /images/dishes/traditional-wings.webp
+- [x] /images/dishes/traditional-wings.webp
 - [ ] /images/dishes/pan-seared-pot-stickers.webp
 - [ ] /images/dishes/crispy-green-bean-fries.webp
 - [ ] /images/dishes/spinach-artichoke-dip.webp

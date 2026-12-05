@@ -44,7 +44,10 @@ def main() -> None:
             if os.path.getsize(target) <= max_kb * 1024 or quality == 55:
                 break
             quality -= 5
-        os.remove(path)
+        try:
+            os.remove(path)
+        except FileNotFoundError:
+            pass  # another concurrent normalize run already renamed it
         print(f"{slug}.webp  {im.size[0]}x{im.size[1]}  {os.path.getsize(target)//1024} KB (q{quality})")
 
 if __name__ == "__main__":

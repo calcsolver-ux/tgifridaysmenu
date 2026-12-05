@@ -17,23 +17,23 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/fridaystm-signature-whiskey-glaze-sampler.webp
 - [x] /images/dishes/boneless-wings.webp
 - [x] /images/dishes/pretzel-bites.webp
-- [ ] /images/dishes/fridays-feast-pick-2.webp
-- [ ] /images/dishes/fridays-feast-pick-3.webp
-- [ ] /images/dishes/the-classic.webp
+- [x] /images/dishes/fridays-feast-pick-2.webp
+- [x] /images/dishes/fridays-feast-pick-3.webp
+- [x] /images/dishes/the-classic.webp
 - [x] /images/dishes/fridaystm-big-ribs.webp
 - [x] /images/dishes/dragon-glazed-salmon.webp
-- [ ] /images/dishes/salmon-filet.webp
+- [x] /images/dishes/salmon-filet.webp
 - [x] /images/dishes/12oz-new-york-strip.webp
 - [x] /images/dishes/8oz-sirloin.webp
-- [ ] /images/dishes/whiskey-glazed-chicken.webp
+- [x] /images/dishes/whiskey-glazed-chicken.webp
 - [x] /images/dishes/cajun-shrimp-chicken-pasta.webp
 - [x] /images/dishes/fried-shrimp.webp
 - [x] /images/dishes/sizzling-chicken-shrimp.webp
-- [ ] /images/dishes/sizzling-chicken-cheese.webp
-- [ ] /images/dishes/fish-chips.webp
+- [x] /images/dishes/sizzling-chicken-cheese.webp
+- [x] /images/dishes/fish-chips.webp
 - [x] /images/dishes/crispy-chicken-fingers.webp
-- [ ] /images/dishes/bruschetta-chicken-pasta.webp
-- [ ] /images/dishes/the-frrib-sandwich.webp
+- [x] /images/dishes/bruschetta-chicken-pasta.webp
+- [x] /images/dishes/the-frrib-sandwich.webp
 - [x] /images/dishes/cheeseburger.webp
 - [x] /images/dishes/truffle-mushroom-burger.webp
 - [x] /images/dishes/chicken-caesar-salad.webp
@@ -79,9 +79,9 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/dishes/loud-loaded-nachos-platter.webp
 - [ ] /images/dishes/goal-line-platter.webp
 - [x] /images/dishes/traditional-wings.webp
-- [ ] /images/dishes/pan-seared-pot-stickers.webp
-- [ ] /images/dishes/crispy-green-bean-fries.webp
-- [ ] /images/dishes/spinach-artichoke-dip.webp
+- [x] /images/dishes/pan-seared-pot-stickers.webp
+- [x] /images/dishes/crispy-green-bean-fries.webp
+- [x] /images/dishes/spinach-artichoke-dip.webp
 - [x] /images/dishes/fridaystm-signature-whiskey-glaze-burger.webp
 - [ ] /images/dishes/philly-cheesesteak-sandwich.webp
 - [ ] /images/dishes/fridays-crispy-chicken-sandwich.webp

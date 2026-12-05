@@ -54,11 +54,11 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/plain-broccoli.webp
 - [x] /images/dishes/caesar-side-salad.webp
 - [x] /images/dishes/house-side-salad.webp
-- [ ] /images/dishes/4-cheese-mac-cheese-party-tray.webp
-- [ ] /images/dishes/slaw-party-tray.webp
-- [ ] /images/dishes/jasmine-rice-party-tray.webp
-- [ ] /images/dishes/the-bones-platter.webp
-- [ ] /images/dishes/wings-combo-platter.webp
+- [x] /images/dishes/4-cheese-mac-cheese-party-tray.webp
+- [x] /images/dishes/slaw-party-tray.webp
+- [x] /images/dishes/jasmine-rice-party-tray.webp
+- [x] /images/dishes/the-bones-platter.webp
+- [x] /images/dishes/wings-combo-platter.webp
 - [ ] /images/dishes/traditional-wings-platter.webp
 - [ ] /images/dishes/boneless-wings-platter.webp
 - [ ] /images/dishes/fridaystm-classic-app-platter.webp
@@ -76,19 +76,19 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [ ] /images/dishes/garlic-broccoli-party-tray.webp
 - [ ] /images/dishes/mashed-potatoes-party-tray.webp
 - [ ] /images/dishes/fries-party-tray.webp
-- [ ] /images/dishes/loud-loaded-nachos-platter.webp
-- [ ] /images/dishes/goal-line-platter.webp
+- [x] /images/dishes/loud-loaded-nachos-platter.webp
+- [x] /images/dishes/goal-line-platter.webp
 - [x] /images/dishes/traditional-wings.webp
 - [x] /images/dishes/pan-seared-pot-stickers.webp
 - [x] /images/dishes/crispy-green-bean-fries.webp
 - [x] /images/dishes/spinach-artichoke-dip.webp
 - [x] /images/dishes/fridaystm-signature-whiskey-glaze-burger.webp
-- [ ] /images/dishes/philly-cheesesteak-sandwich.webp
-- [ ] /images/dishes/fridays-crispy-chicken-sandwich.webp
-- [ ] /images/dishes/fridaystm-signature-whiskey-glazed-chicken-sandwich.webp
-- [ ] /images/dishes/bacon-ranch-chicken-sandwich.webp
+- [x] /images/dishes/philly-cheesesteak-sandwich.webp
+- [x] /images/dishes/fridays-crispy-chicken-sandwich.webp
+- [x] /images/dishes/fridaystm-signature-whiskey-glazed-chicken-sandwich.webp
+- [x] /images/dishes/bacon-ranch-chicken-sandwich.webp
 - [x] /images/dishes/bacon-cheeseburger.webp
-- [ ] /images/dishes/texas-bbq-bacon-cheeseburger.webp
+- [x] /images/dishes/texas-bbq-bacon-cheeseburger.webp
 - [x] /images/dishes/million-dollar-cobb.webp
 - [x] /images/dishes/thai-mango-salad.webp
 - [x] /images/dishes/white-cheddar-broccoli-soup.webp

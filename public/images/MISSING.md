@@ -59,18 +59,18 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/jasmine-rice-party-tray.webp
 - [x] /images/dishes/the-bones-platter.webp
 - [x] /images/dishes/wings-combo-platter.webp
-- [ ] /images/dishes/traditional-wings-platter.webp
-- [ ] /images/dishes/boneless-wings-platter.webp
-- [ ] /images/dishes/fridaystm-classic-app-platter.webp
-- [ ] /images/dishes/loaded-potato-skins-platter.webp
-- [ ] /images/dishes/dessert-platter.webp
-- [ ] /images/dishes/whiskey-glaze-bbq-ribs-platter.webp
-- [ ] /images/dishes/grilled-chicken-ribs-bundle.webp
-- [ ] /images/dishes/bones-bundle.webp
-- [ ] /images/dishes/fridaystm-bbq-ribs-party-tray.webp
-- [ ] /images/dishes/fridaystm-fried-shrimp-party-tray.webp
-- [ ] /images/dishes/fridaystm-million-dollar-cobb-party-tray.webp
-- [ ] /images/dishes/fridaystm-garlic-bread-sticks-party-tray.webp
+- [x] /images/dishes/traditional-wings-platter.webp
+- [x] /images/dishes/boneless-wings-platter.webp
+- [x] /images/dishes/fridaystm-classic-app-platter.webp
+- [x] /images/dishes/loaded-potato-skins-platter.webp
+- [x] /images/dishes/dessert-platter.webp
+- [x] /images/dishes/whiskey-glaze-bbq-ribs-platter.webp
+- [x] /images/dishes/grilled-chicken-ribs-bundle.webp
+- [x] /images/dishes/bones-bundle.webp
+- [x] /images/dishes/fridaystm-bbq-ribs-party-tray.webp
+- [x] /images/dishes/fridaystm-fried-shrimp-party-tray.webp
+- [x] /images/dishes/fridaystm-million-dollar-cobb-party-tray.webp
+- [x] /images/dishes/fridaystm-garlic-bread-sticks-party-tray.webp
 - [ ] /images/dishes/fridaystm-pan-seared-pot-stickers-party-tray.webp
 - [ ] /images/dishes/mega-onion-rings.webp
 - [ ] /images/dishes/garlic-broccoli-party-tray.webp

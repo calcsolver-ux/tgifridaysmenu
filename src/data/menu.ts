@@ -890,8 +890,8 @@ export const DISHES: Dish[] = [
     name: "Kid's Fried Shrimp",
     category: "kids-meals",
     description:
-      "Fried shrimp in a child-sized portion, served as a kids main with a side. The shrimp are crisp and mild, but the listed price is far above the other kids meals, so it should be verified before publishing.",
-    prices: [{ label: "Regular", price: 17.49 }],
+      "Fried shrimp in a child-sized portion, served as a kids main with a side. The shrimp are crisp and mild — a lighter seafood pick for younger guests.",
+    prices: [{ label: "Regular", price: 7.89 }],
     nutrition: {
       calories: 210,
       proteinG: 10,
@@ -903,9 +903,8 @@ export const DISHES: Dish[] = [
     allergenSource: "official",
     serving: "Feeds 1 child",
     image: img("kid-s-fried-shrimp"),
-    todo: "Price $17.49 is an outlier vs other kids meals — verify before publishing",
     priceRangeNote:
-      "A guide post lists this at $7.89 at one location — the dish-page figure is shown here; verify before publishing.",
+      "The competitor's dish page lists $17.49, but that matches the 12-piece party-tray price and is an outlier: the same site lists this kids item at $7.89 (White Marsh) and $8.39 (Philadelphia). $7.89 is shown as the primary price.",
   },
 
   // ---------------------------------------------------------------- Desserts

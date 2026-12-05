@@ -313,7 +313,7 @@ export const POSTS: Post[] = [
     sections: [
       {
         heading: "What Is the $5 Happy Hour?",
-        body: "The TGI Fridays happy hour is a $5 deal on selected premium cocktails, available for dine-in only at participating locations in the United States. The key word is selected: not every cocktail on the menu is included, and the list of included drinks is set by the location. It is also a dine-in offer, so it does not apply to takeout or delivery orders. Because participation varies, a location that does not take part will not honour the $5 price, and the only reliable way to know is to check with the restaurant itself before you go.",
+        body: "The TGI Fridays happy hour is a $5 deal on selected premium cocktails, beers, wines and food bites, available for dine-in only at participating locations in the United States. The key word is selected: not every drink or dish on the menu is included, and the list of included items is set by the location. It is also a dine-in offer, so it does not apply to takeout or delivery orders. Because participation varies, a location that does not take part will not honour the $5 price, and the only reliable way to know is to check with the restaurant itself before you go.",
       },
       {
         heading: "Happy Hour Times: There Is No National Schedule",
@@ -321,7 +321,7 @@ export const POSTS: Post[] = [
       },
       {
         heading: "What You Save",
-        body: "The saving is easy to work out because the price is flat. One cocktail costs $5, two cost $10, three cost $15 and four cost $20, all before tax and tip. That makes it simple to compare against the regular menu price, though the saving depends on which cocktails are included at your location. Tax and tip are added on top of the $5 price, so the final bill will be higher than the round numbers above. There is no published limit on how many $5 cocktails can be ordered, but the offer is dine-in only and subject to the location's own rules.",
+        body: "The saving is easy to work out because the price is flat. One cocktail costs $5, two cost $10, three cost $15 and four cost $20, all before tax and tip. That makes it simple to compare against the regular menu price, though the saving depends on which cocktails are included at your location. Tax and tip are added on top of the $5 price, so the final bill will be higher than the round numbers above. As a sample order, one qualifying cocktail, one beer and one food bite come to $15 before tax and tip. There is no published limit on how many $5 cocktails can be ordered, but the offer is dine-in only and subject to the location's own rules.",
         table: {
           headers: ["Cocktails", "Price (before tax + tip)"],
           rows: [
@@ -344,6 +344,22 @@ export const POSTS: Post[] = [
         ],
       },
       {
+        heading: "Drinks and Food Seen on Earlier Happy Hour Menus",
+        body: "The current national promotion does not publish a complete list of included cocktails or food bites, so the names below come from earlier TGI Fridays happy hour menus. They show the kind of drinks and dishes the promotion has featured, but they are not a confirmed list for the 2026 $5 offer, and availability must be checked with the restaurant. Earlier cocktail names include the Black Walnut Old Fashioned, Double Berry Mojito, Smoky Repo Ranch Water, Hawaiian Mai Tai, Classic Margarita, Fridays Original Long Island Tea and Electric Lemonade. Earlier beer, wine and seltzer choices included Coors Light, Miller Lite, Bud Light, Blue Moon Belgian White, Modelo Especial, White Claw Black Cherry, Josh Cellars Cabernet Sauvignon and Ecco Domani Pinot Grigio, plus a spirit with a single mixer in vodka, tequila, bourbon, whiskey or rum. Earlier food bites included Truffle Tot-Chos, Stuffed Mushrooms, Loaded Potato Skins, Steakhouse Meatballs and Mozzarella Sticks. None of these should be assumed to be $5 at your location today.",
+        table: {
+          headers: ["Earlier cocktail", "Type"],
+          rows: [
+            ["Black Walnut Old Fashioned", "Whiskey cocktail"],
+            ["Double Berry Mojito", "Rum cocktail"],
+            ["Smoky Repo Ranch Water", "Tequila cocktail"],
+            ["Hawaiian Mai Tai", "Rum cocktail"],
+            ["Classic Margarita", "Tequila cocktail"],
+            ["Fridays Original Long Island Tea", "Mixed spirit cocktail"],
+            ["Electric Lemonade", "Vodka-based cocktail"],
+          ],
+        },
+      },
+      {
         heading: "Happy Hour Outside the US",
         body: "Outside the United States the deals look different. In Australia, cocktails are listed at A$12.90, with schooners, house wine and spirits at A$6.90, plus a bites menu, and prices vary by state with no service on public holidays. In India there is no readable national price list, and the guidance is to contact the restaurant directly through tgifindia.com. The $5 US deal does not carry over to these markets, so travellers should not expect the same prices abroad.",
       },
@@ -363,7 +379,7 @@ export const POSTS: Post[] = [
       },
       {
         q: "What is included in the $5 happy hour?",
-        a: "Selected premium cocktails at $5 each, dine-in only, at participating US locations. Not every cocktail is included, and the list varies by location.",
+        a: "Selected premium cocktails, beers, wines and food bites at $5 each, dine-in only, at participating US locations. Not every item is included, and the list varies by location.",
       },
       {
         q: "Is happy hour available for takeout or delivery?",
@@ -1204,6 +1220,541 @@ export const POSTS: Post[] = [
       { label: "Who Owns TGI Fridays in USA", href: "/blog/who-owns-tgi-fridays" },
       { label: "What Does TGI Fridays Mean", href: "/blog/what-does-tgi-fridays-mean" },
       { label: "TGI Fridays Happy Hour", href: "/blog/tgi-fridays-happy-hour-times-deals" },
+    ],
+  },
+  {
+    slug: "tgi-fridays-whiskey-glaze-burger",
+    title: "TGI Fridays Whiskey Glaze Burger: Price, Calories & Ingredients",
+    datePublished: "2026-11-05",
+    dateModified: "2026-12-05",
+    excerpt:
+      "The signature Whiskey-Glaze Burger costs $15.29 to $18.49 depending on location, with 1,210 calories before a side. Here are the toppings, the full nutrition figures including 2,840 mg of sodium, and how it compares with the other burgers on the menu.",
+    sections: [
+      {
+        heading: "Quick Facts",
+        body: "The official menu name is the FRIDAYS Signature Whiskey-Glaze Burger, in the Burgers and Sandwiches section. Prices checked on November 4, 2026 ranged from $15.29 to $18.49 across four US locations. The burger carries 1,210 calories without a side, with 62 grams of total fat, 118 grams of carbohydrates, 78 grams of sugar and 47 grams of protein. Sodium is 2,840 mg. The toppings are hickory-smoked bacon, cheddar cheese, lettuce, tomato, red onions, pickles and the signature Whiskey-Glaze, served on a bun.",
+        table: {
+          headers: ["Detail", "Figure"],
+          rows: [
+            ["Official menu name", "FRIDAYS Signature Whiskey-Glaze Burger"],
+            ["Sample US price", "$15.29–$18.49"],
+            ["Calories", "1,210 (without side)"],
+            ["Total fat", "62g (24g saturated, 0g trans)"],
+            ["Carbohydrates", "118g"],
+            ["Total sugar", "78g"],
+            ["Protein", "47g"],
+            ["Sodium", "2,840 mg"],
+            ["Cholesterol", "145 mg"],
+            ["Dietary fibre", "2g"],
+          ],
+        },
+      },
+      {
+        heading: "How Much Does the Whiskey-Glaze Burger Cost?",
+        body: "There is no single nationwide price for this burger. Official online ordering menus show different amounts at different restaurants, with a $3.20 spread between the cheapest and dearest locations in the sample. That is why quoting one national price would be misleading. The figures below are displayed menu prices, not final checkout totals, since tax, delivery charges and optional additions can change what is paid.",
+        table: {
+          headers: ["Location", "Listed price"],
+          rows: [
+            ["Conway, Arkansas", "$15.29"],
+            ["Winchester, Virginia", "$15.39"],
+            ["Erie, Pennsylvania", "$15.49"],
+            ["Orlando / SeaWorld, Florida", "$18.49"],
+          ],
+        },
+      },
+      {
+        heading: "What Is on the Burger?",
+        body: "The burger is built from a beef patty and bun with hickory-smoked bacon, cheddar cheese, lettuce, tomato, red onions and pickles, finished with the signature Whiskey-Glaze. The bacon and cheddar supply the savoury side, the lettuce and tomato add freshness, the red onion and pickles bring sharpness and acidity, and the glaze adds the sweet-and-savoury finish that gives the burger its name.",
+        list: [
+          "Beef patty — the main protein",
+          "Hickory-smoked bacon — smoky, savoury flavour",
+          "Cheddar cheese — rich, sharp cheese flavour",
+          "Lettuce and tomato — freshness and moisture",
+          "Red onions and pickles — sharpness and tangy contrast",
+          "Signature Whiskey-Glaze — sweet-and-savoury sauce finish",
+          "Burger bun — holds the build together",
+        ],
+      },
+      {
+        heading: "What Makes the Whiskey-Glaze Special?",
+        body: "The glaze is the burger's defining feature rather than just another burger sauce. TGI Fridays describes its Signature Whiskey-Glaze as made with Jack Daniel's Tennessee Whiskey, and the brand's Australian description also names brown sugar, molasses, herbs and spices in its flavour profile. That combination explains the sweet-and-savoury direction, which is different from a straightforward barbecue sauce built on tomato, vinegar and spice. The same glaze appears across burgers, chicken and ribs, making it one of the sauces most closely tied to the restaurant. The published material does not state how much alcohol remains in the finished sauce after preparation, so anyone avoiding alcohol completely should ask the restaurant directly rather than assume cooking removes all of it.",
+      },
+      {
+        heading: "Calories and Nutrition in Full",
+        body: "The February 17, 2026 US nutrition guide lists the Whiskey-Glazed Burger at 1,210 calories without a side. Two figures deserve attention: the 78 grams of total sugar and the 2,840 mg of sodium, which is above the US Food and Drug Administration's 2,300 mg Daily Value for adults. Saturated fat is 24 grams, above the 20 gram Daily Value used on US Nutrition Facts labels. The 47 grams of protein is substantial, but it does not cancel out the high sodium, saturated fat or sugar. This is a large meal nutritionally even before a side or drink is added.",
+        table: {
+          headers: ["Nutrient", "Amount"],
+          rows: [
+            ["Calories", "1,210 kcal"],
+            ["Total fat", "62g"],
+            ["Saturated fat", "24g"],
+            ["Trans fat", "0g"],
+            ["Cholesterol", "145 mg"],
+            ["Sodium", "2,840 mg"],
+            ["Total carbohydrates", "118g"],
+            ["Dietary fibre", "2g"],
+            ["Total sugars", "78g"],
+            ["Protein", "47g"],
+          ],
+        },
+      },
+      {
+        heading: "Does the 1,210 Calories Include Fries?",
+        body: "No. The 2026 nutrition guide lists the burger under a heading for burgers and sandwiches without a side, and it lists seasoned fries separately at 230 calories. Ordering the burger with that serving of fries brings the simple combined total to 1,440 calories. That calculation assumes the two listed items are ordered together as separate components; it is not a claim that every restaurant automatically includes fries, since side choices and portions vary.",
+      },
+      {
+        heading: "How It Compares With Other Burgers",
+        body: "The Whiskey-Glazed Burger is near the top of the burger range on calories, but not the highest. The Truffle Mushroom Swiss Burger sits above it at 1,280 calories, while the Philly Cheesesteak is close behind at 1,200. At the other end, the Big Queso Energy Burger is listed at 940 calories. A useful direct comparison is the Bacon Cheeseburger: at the Conway, Arkansas location it costs $14.69 against $15.29 for the Whiskey-Glaze Burger, and its 970 calories are 240 fewer. The $0.60 difference buys the signature glaze and its topping combination rather than a different patty.",
+        table: {
+          headers: ["Burger", "Calories (without side)"],
+          rows: [
+            ["Big Queso Energy Burger", "940"],
+            ["Bacon Cheeseburger", "970"],
+            ["Beyond Meat Cheeseburger", "1,020"],
+            ["Texas BBQ Bacon Cheeseburger", "1,170"],
+            ["Philly Cheesesteak", "1,200"],
+            ["Whiskey-Glazed Burger", "1,210"],
+            ["Truffle Mushroom Swiss Burger", "1,280"],
+          ],
+        },
+      },
+      {
+        heading: "Allergens and Dietary Notes",
+        body: "The cheddar is a dairy ingredient and the bun is a wheat product, so the burger is not suitable for guests avoiding dairy or gluten in its standard form. TGI Fridays offers burger modifications including a lettuce-wrapped green-style option, but the sauce and other ingredients still need to be checked separately. Kitchens use shared cooking and preparation areas, so the company cannot guarantee that any item is completely free from allergens. Guests with food allergies should check the full allergen table and tell their server before ordering.",
+      },
+      {
+        heading: "Is the Whiskey-Glaze Burger Worth Ordering?",
+        body: "This burger makes the most sense for someone who specifically wants the signature glaze rather than a basic bacon cheeseburger. The topping combination is straightforward, but the nutrition figures are heavy, and adding fries takes the meal to 1,440 calories. If the priority is the glaze flavour, this is the obvious order. If a conventional bacon-and-cheese combination is enough, the Bacon Cheeseburger costs less at the Conway location and carries fewer calories. Either way, compare the price and calories before adding fries or extras, since the headline price alone does not tell the whole story.",
+      },
+      {
+        heading: "Official Sources and Research Method",
+        body: "Nutrition and allergen figures come from the official TGI Fridays US Nutrition and Allergen Guide dated February 17, 2026. Prices were checked against four official US online ordering menus (Conway, Arkansas; Winchester, Virginia; Erie, Pennsylvania; Orlando / SeaWorld, Florida) on November 4, 2026. Ingredient details were checked against the published restaurant menu and the brand's sauce description. No purchase or taste test was made, and no firsthand restaurant experience is claimed. Prices vary by location and can change.",
+      },
+    ],
+    faqs: [
+      {
+        q: "How much does the TGI Fridays Whiskey-Glaze Burger cost?",
+        a: "Official US online menus checked on November 4, 2026 listed it between $15.29 and $18.49 across the four locations researched. The exact price depends on the restaurant.",
+      },
+      {
+        q: "How many calories are in the Whiskey-Glaze Burger?",
+        a: "The official February 2026 nutrition guide lists 1,210 calories for the burger without a side. Adding the separately listed 230-calorie seasoned fries brings the calculated total to 1,440 calories.",
+      },
+      {
+        q: "What comes on the TGI Fridays Whiskey-Glaze Burger?",
+        a: "Hickory-smoked bacon, cheddar cheese, lettuce, tomato, red onions, pickles and Signature Whiskey-Glaze, served as a burger on a bun.",
+      },
+      {
+        q: "Does the Whiskey-Glaze contain Jack Daniel's?",
+        a: "TGI Fridays describes its Signature Whiskey-Glaze as made with Jack Daniel's Tennessee Whiskey. The publicly available information does not state the residual alcohol content of the finished sauce.",
+      },
+      {
+        q: "How much protein is in the Whiskey-Glaze Burger?",
+        a: "The official nutrition guide lists 47 grams of protein per burger, without a side.",
+      },
+      {
+        q: "Is the Whiskey-Glaze Burger gluten-free?",
+        a: "No. A standard burger has a wheat bun, and the nutrition guide highlights wheat as an ingredient. A lettuce-wrapped option exists, but sauces and preparation must still be checked, and the shared kitchen cannot guarantee a gluten-free result.",
+      },
+    ],
+    relatedLinks: [
+      { label: "FRIDAYS Signature Whiskey Glaze Burger", href: "/burgers-sandwiches/fridaystm-signature-whiskey-glaze-burger" },
+      { label: "Bacon Cheeseburger", href: "/burgers-sandwiches/bacon-cheeseburger" },
+      { label: "Texas BBQ Bacon Cheeseburger", href: "/burgers-sandwiches/texas-bbq-bacon-cheeseburger" },
+      { label: "TGI Fridays Whiskey Glazed Ribs", href: "/blog/tgi-fridays-whiskey-glazed-ribs" },
+    ],
+  },
+  {
+    slug: "how-has-tgi-fridays-menu-changed-over-the-years",
+    title: "How Has the TGI Fridays Menu Changed Over the Years?",
+    datePublished: "2026-11-04",
+    dateModified: "2026-12-05",
+    excerpt:
+      "From a small 1965 bar menu to Loaded Potato Skins, the Jack Daniel's Grill, plant-based dishes and the 2023 Grilled & Sauced range — how the TGI Fridays menu changed decade by decade, and which classics never left.",
+    sections: [
+      {
+        heading: "The Original Menu (1965)",
+        body: "TGI Fridays was founded by Alan Stillman, and the first restaurant opened on March 15, 1965, on the corner of First Avenue and 63rd Street in Manhattan, New York. At the start it was more of a friendly local bar than a full restaurant, popular with young professionals who wanted somewhere to socialise over drinks. The food menu was short, built around American-style bar food and handcrafted cocktails, and the focus was the social atmosphere rather than an extensive list of dishes. As the restaurant grew more popular, more food choices were added.",
+      },
+      {
+        heading: "The 1970s: Iconic Appetisers",
+        body: "The 1970s were the decade the menu found its identity. As the restaurant grew, more food options arrived, and the most important addition was the Loaded Potato Skins in 1974. Basic potato skins were turned into a shareable snack with melted cheese and bacon, and the dish became one of the most recognised items on the menu. Other additions in the same period pushed the same idea: more American-style appetisers, food made for sharing, and more attention to presentation. The sharing concept that still shapes the menu today started here.",
+        list: [
+          "Loaded Potato Skins added in 1974",
+          "More American-style appetisers",
+          "Shareable food for the table",
+          "More focus on presentation",
+        ],
+      },
+      {
+        heading: "The 1980s: More Food and Drinks",
+        body: "Through the 1980s the menu kept widening, and the drinks list grew beyond cocktails. The restaurant added Fridays Flings, smoothies and other non-alcoholic drinks, which brought in customers who wanted something different from a cocktail. Flair bartending also became a central part of the dining experience. By the end of the decade the restaurant was no longer just a bar: it had appetisers, desserts and family-friendly food, and was becoming a casual dining restaurant in the modern sense.",
+      },
+      {
+        heading: "The 1990s: The Jack Daniel's Grill",
+        body: "The most recognisable change of the 1990s came in 1997, when the Jack Daniel's Grill concept was introduced nationally. It gave the restaurant its signature whiskey glaze, a sweet-and-savoury sauce that could be used across chicken, ribs and other grilled dishes. The menu shifted towards bolder flavours and unusual combinations rather than traditional American restaurant cooking, and the glaze became the flavour most people associate with the brand.",
+        list: [
+          "Signature glazed dishes",
+          "More flavourful chicken and meat",
+          "More steak and entree options",
+          "More focus on sauces and marinades",
+          "More variety of desserts and special drinks",
+        ],
+      },
+      {
+        heading: "The 2000s: More Variety and Family Food",
+        body: "By the 2000s TGI Fridays was a well-known international casual dining chain, and the menu was built to cover full meals rather than just appetisers. Burgers and sandwiches, chicken and grilled entrees, ribs and steaks, salads and soups, appetisers and sharing platters, and desserts and special drinks all had their place. Sharing platters became more popular, and the menu was increasingly about the whole experience rather than individual dishes.",
+      },
+      {
+        heading: "The 2010s: Changing Customer Preferences",
+        body: "In the 2010s, customers started asking for lighter options, clearer information about what was in their food, and meat-free alternatives. TGI Fridays responded by adding plant-based dishes, starting with a Beyond Meat cheeseburger in 2018 and more plant-based food in October 2020. The later additions included Beyond Chili, Beyond Chili Loaded Potato Skins, Beyond Chili Ballpark Nachos and a Beyond Chili Cheeseburger, adapting popular menu items into meat-free versions. The chain also kept experimenting with seasonal food and new flavours.",
+      },
+      {
+        heading: "The 2020s: Bold Flavours and Grilled & Sauced",
+        body: "In June 2023 the restaurant added the Grilled & Sauced menu, one of the biggest changes since the Whiskey Glaze arrived in the 1990s. Customers could build their own meal by choosing a grilled protein and a signature sauce or rub, with flavours including Al Pastor, Korean Red Chile and Spiked Orange Glaze. The idea balanced the traditional American favourites with global flavours, sauces and bespoke combinations that customers now expect.",
+      },
+      {
+        heading: "The Menu in 2026",
+        body: "Today the menu still carries its classic American casual dining food alongside newer combinations, and it varies by restaurant, country and the date it was last updated. Recent US additions include the burger and chicken sandwich range, grilled chicken and ribs, salads and bowls, and desserts. A February 2026 promotion, Fondue-FR!, poured cheese at the table and highlighted Loaded Potato Skins, Crispy Chicken Sandwiches, Bacon Cheeseburgers and the Truffle Mushroom Burger, showing the chain still promotes its popular dishes in new ways.",
+        table: {
+          headers: ["Menu category", "Popular dishes"],
+          rows: [
+            ["Appetisers", "Loaded Potato Skins, Mozzarella Sticks, Wings"],
+            ["Burgers", "Bacon Cheeseburger, Whiskey Glazed Burger"],
+            ["Sandwiches", "Crispy Chicken Sandwich, Chicken Sandwich"],
+            ["Chicken", "Whiskey Glazed Chicken, Chicken Bites"],
+            ["Main course", "Ribs, Steaks, Grilled Chicken"],
+            ["Salads / Bowls", "Chicken Bowls, Fresh Salads"],
+            ["Desserts", "Brownies and more"],
+            ["Drinks", "Cocktails, Mocktails, Refreshing Drinks"],
+          ],
+        },
+      },
+      {
+        heading: "Old Menu vs New Menu",
+        body: "The biggest difference between the old menu and the new one is variety. The original menu was tied to a bar concept with simple American food; the current menu is a complete casual dining experience with shareable dishes, whiskey-glaze and spicy global flavours, a wide burger range, glazed and grilled chicken, and some plant-based options. Drinks have broadened from cocktails to mocktails and other drinks, and the menu now changes through bespoke dishes and limited-time offers rather than staying fixed.",
+        table: {
+          headers: ["Feature", "Old TGI Fridays", "New TGI Fridays"],
+          rows: [
+            ["Focus", "Bar and simple American food", "Complete casual dining experience"],
+            ["Appetisers", "Limited options", "Wide selection of shareable dishes"],
+            ["Flavours", "Traditional American flavours", "Whiskey glaze, spicy and global flavours"],
+            ["Burgers", "Simple food", "Variety of burgers with toppings"],
+            ["Chicken", "Basic American-style food", "Glazed, grilled, crispy and specialty chicken"],
+            ["Dietary options", "Fewer options", "Some plant-based options"],
+            ["Drinks", "Lots of focus on cocktails", "Cocktails, mocktails and other drinks"],
+            ["Menu ideas", "Traditional restaurant foods", "Bespoke and limited-time offers"],
+          ],
+        },
+      },
+      {
+        heading: "Why Does the Menu Keep Changing?",
+        body: "Menus change because customers change. Adding new sauces, global flavours, plant-based options and creative combinations keeps the restaurant relevant, while new variations on popular dishes keep the classics interesting without removing them. New menus also give people a reason to visit, and a wider range means different people at the same table can all find something. The casual dining market is competitive, so the menu has to keep improving in flavour, presentation and choice.",
+      },
+      {
+        heading: "Will the Menu Keep Changing?",
+        body: "It is very likely the menu will keep changing as customer expectations change, with more creative sauces, new burger combinations, more grilled food, plant-based options and limited-time offers. The most recognised dishes are likely to stay, though: Loaded Potato Skins, burgers, wings, ribs and signature glazed dishes built the restaurant's reputation over the decades, and the challenge is keeping the menu fresh while keeping those flavours the same.",
+      },
+      {
+        heading: "Sources",
+        body: "This guide is based on the restaurant's published history and menu information, including the founding date of March 15, 1965, the 1974 introduction of Loaded Potato Skins, the 1997 national launch of the Jack Daniel's Grill, the 2018 Beyond Meat cheeseburger, the October 2020 plant-based additions, the June 2023 Grilled & Sauced menu and the February 2026 Fondue-FR! promotion. Dates and dish names are historical facts; availability and prices vary by location and over time.",
+      },
+    ],
+    faqs: [
+      {
+        q: "When did TGI Fridays open?",
+        a: "The first restaurant opened on March 15, 1965, in New York City. It was founded by Alan Stillman.",
+      },
+      {
+        q: "What was the first popular dish on the menu?",
+        a: "Loaded Potato Skins. They were introduced in 1974 and became one of the most recognised dishes on the menu.",
+      },
+      {
+        q: "When did the Jack Daniel's Grill come out?",
+        a: "The Jack Daniel's Grill was introduced nationally in 1997, bringing the signature whiskey flavours to the menu.",
+      },
+      {
+        q: "Did they add any plant-based foods?",
+        a: "Yes. A Beyond Meat cheeseburger arrived in 2018, and more plant-based options followed in October 2020.",
+      },
+      {
+        q: "What was the Grilled & Sauced menu?",
+        a: "Added in June 2023, it let customers pair grilled proteins with signature sauces and rubs, including Al Pastor, Korean Red Chile and Spiked Orange Glaze.",
+      },
+      {
+        q: "Do they still have their classic dishes?",
+        a: "Many locations still serve the classics, such as Loaded Potato Skins, burgers, wings, ribs and signature glazed dishes, though this can vary between locations.",
+      },
+      {
+        q: "Does the menu vary between locations?",
+        a: "Yes. The menu, prices, offers and availability can vary between countries and even individual restaurants. Always check the current menu at your local restaurant.",
+      },
+    ],
+    relatedLinks: [
+      { label: "TGI Fridays Loaded Potato Skins", href: "/blog/tgi-fridays-loaded-potato-skins" },
+      { label: "TGI Fridays Boneless Wings", href: "/blog/tgi-fridays-boneless-wings" },
+      { label: "TGI Fridays Vegetarian Menu", href: "/blog/tgi-fridays-vegetarian-menu" },
+      { label: "TGI Fridays Whiskey Glazed Ribs", href: "/blog/tgi-fridays-whiskey-glazed-ribs" },
+    ],
+  },
+  {
+    slug: "tgi-fridays-menu-and-prices-in-philadelphia",
+    title: "TGI Fridays Menu and Prices in Philadelphia [2026]",
+    datePublished: "2026-11-03",
+    dateModified: "2026-12-05",
+    excerpt:
+      "Philadelphia prices for the TGI Fridays menu, from $10.29 appetisers to the $18.79 Philly Cheesesteak, plus the 4000 City Ave location — and why its 'Coming Soon!' status means calling first.",
+    sections: [
+      {
+        heading: "Quick Price Overview",
+        body: "The Philadelphia menu is based on the restaurant's Philadelphia-specific online menu, with prices in US dollars. Appetisers run from $10.29 to $22.49, burgers and sandwiches from $12.59 to $18.79, main courses from $16.09 to $22.99, and steaks and grilled meals from $19.49 to $35.29. Kids' meals are $7.89 to $8.39, desserts $9.69 to $10.19, non-alcoholic drinks $3.59 to $6.99 and side dishes $3.19 to $6.39. These are representative listed prices, not a fixed bill estimate: combinations, customisations, taxes and delivery charges can change the final amount.",
+        table: {
+          headers: ["Menu category", "Price range"],
+          rows: [
+            ["Appetisers and starters", "$10.29–$22.49"],
+            ["Burgers and sandwiches", "$12.59–$18.79"],
+            ["Main courses", "$16.09–$22.99"],
+            ["Steaks and grilled meals", "$19.49–$35.29"],
+            ["Kids' meals", "$7.89–$8.39"],
+            ["Desserts", "$9.69–$10.19"],
+            ["Non-alcoholic drinks", "$3.59–$6.99"],
+            ["Side dishes", "$3.19–$6.39"],
+          ],
+        },
+      },
+      {
+        heading: "Appetisers and Starters in Philadelphia",
+        body: "Appetisers are a big part of the Philadelphia menu, with fried snacks, cheese dishes, chicken dishes and potato appetisers, plus sharing platters. Many are heavy, with cheese, bacon and sauces, so guests who want a lighter start may prefer a few small appetisers over a combination platter. The All-Star Platter includes six boneless wings, two cheeseburger sliders and loaded fries, while the Classic Fridays Combo brings several appetiser choices together on one plate.",
+        table: {
+          headers: ["Appetiser", "Price"],
+          rows: [
+            ["Crispy Green Bean Fries", "$10.29"],
+            ["Mozzarella Sticks", "$12.29"],
+            ["Loaded Potato Skins", "$12.99"],
+            ["Loaded Tots", "$13.19"],
+            ["Pretzel Bites", "$13.49"],
+            ["Pan-Seared Pot Stickers", "$13.79"],
+            ["Spinach and Artichoke Dip", "$14.09"],
+            ["Whiskey-Glazed Sesame Chicken Bites", "$16.39"],
+            ["Tostada Nachos", "$16.99"],
+            ["All-Star Platter", "$16.99"],
+            ["Classic Fridays Combo", "$19.49"],
+            ["Fridays Signature Whiskey-Glaze Sampler", "$22.49"],
+          ],
+        },
+      },
+      {
+        heading: "Chicken Wings and Signature Sauces",
+        body: "The Philadelphia menu offers traditional bone-in wings and boneless wings, with sauces including Buffalo, Garlic Parmesan, Whiskey-Glaze and Nashville Hot. The difference between the two is preparation and eating style: bone-in wings appeal to guests who want the classic, while boneless wings work as easy finger food. Sauce changes the character of the dish — Buffalo is tangy and spicy, Garlic Parmesan is savoury, and Whiskey-Glaze is sweeter — so guests who prefer mild flavours should check the spice level or ask the server before ordering. Wing prices depend on the portion size chosen.",
+      },
+      {
+        heading: "Burgers and Sandwiches in Philadelphia",
+        body: "Burgers and sandwiches are one of the main parts of the Philadelphia menu, covering cheeseburgers, bacon burgers, mushroom burgers, chicken sandwiches and a plant-based patty option. Prices run from $12.59 for the Crispy Chicken Sandwich to $18.89 for the Beyond Meat Cheeseburger. The Signature Whiskey-Glaze Burger is listed at $16.69, the Bacon Cheeseburger at $16.19 and the Truffle Mushroom Burger at $17.09, with the Texas BBQ Bacon Cheeseburger at $17.29.",
+        table: {
+          headers: ["Burger or sandwich", "Price"],
+          rows: [
+            ["Fridays Crispy Chicken Sandwich", "$12.59"],
+            ["Cheeseburger", "$13.59"],
+            ["Cheeseburger Sliders", "$13.59"],
+            ["Bacon Cheeseburger", "$16.19"],
+            ["Signature Whiskey-Glaze Burger", "$16.69"],
+            ["Signature Whiskey-Glazed Chicken Sandwich", "$16.69"],
+            ["Bacon Ranch Chicken Sandwich", "$16.69"],
+            ["Truffle Mushroom Burger", "$17.09"],
+            ["Texas BBQ Bacon Cheeseburger", "$17.29"],
+            ["Beyond Meat Cheeseburger", "$18.89"],
+            ["NEW Philly Cheesesteak", "$18.79"],
+          ],
+        },
+      },
+      {
+        heading: "The Philly Cheesesteak: A Local-Style Choice",
+        body: "The most interesting item on the Philadelphia menu is the NEW Philly Cheesesteak, listed at $18.79. Philadelphia is widely associated with the cheesesteak, a sandwich of thinly sliced beef and melted cheese in a long roll, so its presence on a chain menu matters to local diners and visitors. It is the restaurant's own interpretation of a regional food style, not a description of every traditional Philadelphia cheesesteak, since recipes, bread, meat preparation and cheese vary from place to place. Availability should be checked on the Philadelphia restaurant menu before ordering.",
+      },
+      {
+        heading: "Main Courses in Philadelphia",
+        body: "Main courses cover chicken, seafood and pasta, with prices from $16.09 for Bruschetta Chicken Pasta to $22.99 for Sizzling Chicken & Shrimp. The Cajun Shrimp & Chicken Pasta combines sauteed shrimp and chicken with pasta, peppers and a spicy Cajun Alfredo-style sauce, and is listed at $20.59. The NEW Shrimp Scampi Pasta, a seafood-focused pasta, is listed at $22.59, and Fish & Chips at $20.19.",
+        table: {
+          headers: ["Main course", "Price"],
+          rows: [
+            ["Bruschetta Chicken Pasta", "$16.09"],
+            ["Cajun Shrimp & Chicken Pasta", "$20.59"],
+            ["Fish & Chips", "$20.19"],
+            ["Fried Shrimp", "$20.89"],
+            ["Sizzling Chicken & Cheese", "$20.89"],
+            ["NEW Shrimp Scampi Pasta", "$22.59"],
+            ["Sizzling Chicken & Shrimp", "$22.99"],
+          ],
+        },
+      },
+      {
+        heading: "Steaks, Ribs and Grilled Meals in Philadelphia",
+        body: "The Hot Off the Grill section covers steaks, ribs, salmon and chicken, with prices by cut and portion. The Whiskey-Glazed Chicken is listed at $19.49, both salmon dishes at $24.09, the 8 oz Sirloin at $28.09 and the 12 oz New York Strip at $35.29. The Fridays Feast Pick 2 is $22.49 and Pick 3 is $25.69, while The Classic combination meal is $27.79. Rib portion prices depend on the size and preparation chosen, so the online selection should be checked rather than assuming every rib option costs the same.",
+        table: {
+          headers: ["Dish", "Price"],
+          rows: [
+            ["Whiskey-Glazed Chicken", "$19.49"],
+            ["Fridays Feast Pick 2", "$22.49"],
+            ["Dragon-Glazed Salmon", "$24.09"],
+            ["Salmon Filet", "$24.09"],
+            ["Fridays Feast Pick 3", "$25.69"],
+            ["8 oz Sirloin", "$28.09"],
+            ["The Classic", "$27.79"],
+            ["12 oz New York Strip", "$35.29"],
+          ],
+        },
+      },
+      {
+        heading: "Salad and Bowl Options",
+        body: "The Salad and Bowls section offers a different kind of meal from the burgers and grill. One listed option is the Aloha Chicken Bowl at $15.79, with grilled chicken, jasmine rice, mango-tomato-cucumber relish, avocado and a sweet-heat style sauce. A dish with salad ingredients should not automatically be treated as low-calorie or suitable for every dietary requirement, since portion size, sauces and toppings also matter.",
+      },
+      {
+        heading: "Kids Menu in Philadelphia",
+        body: "The Philadelphia kids menu covers familiar dishes in smaller portions, priced from $7.89 to $8.39. Cheddar Mac & Cheese and Pasta are $7.89 each, while Cheese Sliders, Crispy Chicken Fingers and Fried Shrimp are $8.39 each, and the Kid's Cup of Dirt dessert is $3.49. Parents should check servings and ingredients, especially where a child has a food allergy or other dietary requirement.",
+        table: {
+          headers: ["Kids menu item", "Price"],
+          rows: [
+            ["Kid's Cheddar Mac & Cheese", "$7.89"],
+            ["Kid's Pasta", "$7.89"],
+            ["Kid's Cheese Sliders", "$8.39"],
+            ["Kid's Crispy Chicken Fingers", "$8.39"],
+            ["Kid's Fried Shrimp", "$8.39"],
+            ["Kid's Cup of Dirt", "$3.49"],
+          ],
+        },
+      },
+      {
+        heading: "Desserts in Philadelphia",
+        body: "Desserts in Philadelphia include chocolate-based desserts, cake and a sweet pretzel option, priced from $9.69 to $10.19. Brownie Obsession is the recognisable chocolate choice, Warm Vanilla Butter Cake is the cake-based alternative, and Cinnamon Sugar Pretzel Bites offer a different texture with a sweet coating. Desserts are filling after a large meal, so sharing one between two people is often the practical choice.",
+        table: {
+          headers: ["Dessert", "Price"],
+          rows: [
+            ["Cinnamon Sugar Pretzel Bites", "$9.69"],
+            ["Brownie Obsession", "$10.19"],
+            ["Warm Vanilla Butter Cake", "$10.19"],
+          ],
+        },
+      },
+      {
+        heading: "Drinks in Philadelphia",
+        body: "The drinks menu covers soft drinks, iced tea, lemonade, bottled water and energy drinks, with flavoured and blended versions as well. Gold Peak Iced Tea is $3.59, fountain drinks $3.79 and Dasani bottled water $3.90, while Strawberry Passion Tea and Strawberry Lemonade are $4.99 each and Signature Slushes are $4.99. Red Bull is $6.49 and the Red Bull Passion Slush is $6.99. Alcoholic drinks and cocktails have separate prices and availability, which should be checked on the latest drinks menu.",
+        table: {
+          headers: ["Drink", "Price"],
+          rows: [
+            ["Freshly Brewed Gold Peak Iced Tea", "$3.59"],
+            ["Fountain Drinks", "$3.79"],
+            ["Dasani Bottled Water", "$3.90"],
+            ["Strawberry Passion Tea", "$4.99"],
+            ["Strawberry Lemonade", "$4.99"],
+            ["Signature Slushes", "$4.99"],
+            ["Red Bull", "$6.49"],
+            ["Red Bull Passion Slush", "$6.99"],
+          ],
+        },
+      },
+      {
+        heading: "Side Dishes in Philadelphia",
+        body: "Side dishes cover potatoes, rice, vegetables, macaroni and cheese and extra seafood portions, priced from $3.19 to $6.39. Jasmine Rice is $3.19, Mashed Potatoes $3.29, Basket of Breadsticks $4.09, Loaded Mashed Potatoes and Garlic-Butter Broccoli & Cheese $4.29 each, and Four Cheese Mac & Cheese $6.39. Not every side needs to be ordered separately: some main courses already include one, and premium substitutions may increase the bill, so it is worth checking what comes with the entree first.",
+        table: {
+          headers: ["Side dish", "Price"],
+          rows: [
+            ["Jasmine Rice", "$3.19"],
+            ["Mashed Potatoes", "$3.29"],
+            ["Basket of Breadsticks", "$4.09"],
+            ["Loaded Mashed Potatoes", "$4.29"],
+            ["Garlic-Butter Broccoli & Cheese", "$4.29"],
+            ["Side of Broccoli", "$4.79"],
+            ["Fried Shrimp", "$6.29"],
+            ["Four Cheese Mac & Cheese", "$6.39"],
+          ],
+        },
+      },
+      {
+        heading: "Family Meals, Platters and Party Trays",
+        body: "Larger platters and trays suit birthdays, office gatherings, sports viewing and family get-togethers. The Huddle Pack is $30.99 and the Touchdown Pack $32.99, both built around group wing combinations. Party trays include Fries at $8.49, Garlic Bread Sticks at $9.69, the Cajun Shrimp & Chicken Pasta tray at $56.59, the Crispy Chicken Fingers tray at $46.99, the Fried Shrimp tray at $49.39 and the BBQ Ribs tray at $58.99, with the Grilled Chicken & Ribs Bundle at $83.99. The quantity in a tray matters when comparing prices: a lower price is only better value if the serving size is also considered.",
+        table: {
+          headers: ["Party food option", "Price"],
+          rows: [
+            ["Huddle Pack", "$30.99"],
+            ["Touchdown Pack", "$32.99"],
+            ["Fries Party Tray", "$8.49"],
+            ["Garlic Bread Sticks Party Tray", "$9.69"],
+            ["Fridays BBQ Ribs Party Tray", "$58.99"],
+            ["Fridays Cajun Shrimp & Chicken Pasta Party Tray", "$56.59"],
+            ["Fridays Crispy Chicken Fingers Party Tray", "$46.99"],
+            ["Fridays Fried Shrimp Party Tray", "$49.39"],
+            ["Grilled Chicken & Ribs Bundle", "$83.99"],
+          ],
+        },
+      },
+      {
+        heading: "Vegetarian-Friendly Choices and Allergies",
+        body: "Some Philadelphia menu choices may suit vegetarian customers, but ingredients and preparation should always be checked before ordering. The Beyond Meat Cheeseburger is the plant-based patty alternative, but a plant-based patty does not automatically make the whole burger vegan: cheese, sauces, buns and shared cooking equipment may contain animal-derived ingredients or create cross-contact. For gluten-sensitive guests there is a gluten-sensitive menu guide, but an option being listed does not mean cross-contact can be completely avoided. The kitchens process eggs, milk, peanuts, tree nuts, fish, shellfish, soy, sesame and wheat, and cannot guarantee allergen-free meals, so allergies should be raised with staff before ordering.",
+      },
+      {
+        heading: "Philadelphia Location and Contact",
+        body: "The official TGI Fridays location directory lists a Philadelphia restaurant at 4000 City Ave, Philadelphia, PA 19131, United States, with telephone +1 215-878-7070. There is an important status issue: the same official page currently displays 'Coming Soon!' while also showing food items, prices and an Order Now option, which makes it difficult to confirm actual dine-in availability from the page alone. Customers should telephone the restaurant or check the live ordering system before travelling. The official page also lists online ordering, pickup, delivery, catering and facilities for families and larger groups, but actual service availability should be confirmed directly.",
+      },
+      {
+        heading: "How to Order in Philadelphia",
+        body: "Ordering uses the official online ordering website: open it, enter the Philadelphia location or delivery address, check which items are available, select the dishes and any customisation, choose pickup or delivery where offered, and check the final amount before completing the order. Menu prices and checkout prices may differ, since taxes, delivery charges, service fees and extras can increase the total, and third-party delivery platforms may show different prices from the restaurant's own ordering page.",
+      },
+      {
+        heading: "Is TGI Fridays in Philadelphia Worth Considering?",
+        body: "The Philadelphia menu is American casual dining with more than twenty types of dishes and desserts, from Loaded Potato Skins and signature burgers to pasta, steak, seafood and the NEW Philly Cheesesteak, which is the natural dish to try at this branch given the city's sandwich tradition. A main course costs around $16 to $23, while steaks and some combination dishes can reach about $35, and appetisers, drinks and desserts add to the bill. The best approach is to review the local menu, compare portion sizes and choose by budget — and to confirm the branch's operating status first, given the 'Coming Soon!' notice.",
+      },
+      {
+        heading: "Sources and Research Method",
+        body: "Prices in this guide are listed in US dollars and reflect the online prices displayed for the Philadelphia location when the guide was prepared (published November 3, 2026, updated November 4, 2026). Menu items, prices, promotions and availability can change without notice, and prices vary by location, ordering method and selected options. The Philadelphia figures are location-specific and are not a nationwide average.",
+      },
+    ],
+    faqs: [
+      {
+        q: "What is the price of the Philly Cheesesteak in Philadelphia?",
+        a: "The NEW Philly Cheesesteak is listed at $18.79 on the official Philadelphia menu. Availability should be checked before ordering.",
+      },
+      {
+        q: "How much does a burger cost at TGI Fridays in Philadelphia?",
+        a: "Burger and sandwich prices generally range from $12.59 to $18.79. For example, the Cheeseburger costs $13.59, the Bacon Cheeseburger $16.19 and the Signature Whiskey-Glaze Burger $16.69.",
+      },
+      {
+        q: "How much are TGI Fridays appetisers in Philadelphia?",
+        a: "Several appetisers are priced between about $10.29 and $22.49. Popular choices include Mozzarella Sticks at $12.29, Loaded Potato Skins at $12.99 and Loaded Tots at $13.19.",
+      },
+      {
+        q: "Does TGI Fridays in Philadelphia have a kids menu?",
+        a: "Yes. The official Philadelphia menu lists children's options such as Cheddar Mac & Cheese, Pasta, Cheese Sliders, Crispy Chicken Fingers and Fried Shrimp. Listed kids' meal prices range from $7.89 to $8.39.",
+      },
+      {
+        q: "Does TGI Fridays offer vegetarian food?",
+        a: "Yes. The menu includes options that may suit vegetarian customers, including a Beyond Meat Cheeseburger. Ingredients, sauces and preparation methods should be checked before ordering.",
+      },
+      {
+        q: "Does TGI Fridays have a Philly Cheesesteak?",
+        a: "Yes. The Philadelphia location menu lists a NEW Philly Cheesesteak for $18.79. It is one of the locally relevant choices on the menu.",
+      },
+      {
+        q: "What desserts are available at TGI Fridays in Philadelphia?",
+        a: "Listed dessert choices include Brownie Obsession, Warm Vanilla Butter Cake and Cinnamon Sugar Pretzel Bites. Prices range from $9.69 to $10.19.",
+      },
+      {
+        q: "Can customers order TGI Fridays online?",
+        a: "Yes. TGI Fridays provides an official online ordering website for pickup and delivery at participating locations. Customers should enter their address to check whether ordering is available.",
+      },
+      {
+        q: "Where is TGI Fridays located in Philadelphia?",
+        a: "The official website lists its Philadelphia address as 4000 City Ave, Philadelphia, PA 19131. Its listed telephone number is +1 215-878-7070. The current 'Coming Soon!' status should be confirmed by phone before visiting.",
+      },
+      {
+        q: "Are TGI Fridays menu prices the same at every location?",
+        a: "No. Restaurant prices can vary by location, ordering method and selected menu options. The prices in this guide are based on the Philadelphia-specific online menu, not a nationwide average.",
+      },
+    ],
+    relatedLinks: [
+      { label: "Philly Cheesesteak Sandwich", href: "/burgers-sandwiches/philly-cheesesteak-sandwich" },
+      { label: "Burgers & Sandwiches", href: "/burgers-sandwiches" },
+      { label: "TGI Fridays Family Meals", href: "/blog/tgi-fridays-family-meals" },
+      { label: "TGI Fridays Vegetarian Menu", href: "/blog/tgi-fridays-vegetarian-menu" },
     ],
   },
 ];

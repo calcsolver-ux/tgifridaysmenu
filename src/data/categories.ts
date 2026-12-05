@@ -224,15 +224,15 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
   "burgers-sandwiches": {
     slug: "burgers-sandwiches",
     intro:
-      "The TGI Fridays burgers menu covers hand-held mains: beef burgers, chicken sandwiches and hot sandwiches, all served with a side. Some dish details in this section are still being verified, so this guide is written from the dishes already confirmed plus the general structure of the range, and individual dish pages will be completed as the remaining details are checked. Confirmed so far are a cheeseburger at $13.09, a truffle mushroom burger at $15.49 with 1,280 calories, and the FRRIB sandwich at $17.09 with 1,240 calories, against a section median near $15.29. This guide explains how the burgers are built, what the sandwich range covers, what comes with each plate, and how to customise your order.",
+      "The TGI Fridays burgers menu covers hand-held mains: beef burgers, chicken sandwiches and hot sandwiches, all served with a side. Most dish details in this section are now confirmed, including the Philly cheesesteak at $17.29, the crispy chicken sandwich at $10.39, the bacon cheeseburger at $14.69 and the Texas barbecue bacon cheeseburger at $16.09. The signature whiskey glaze burger is priced at $15.29 to $18.49 depending on location, with 1,210 calories before a side. Two sandwich pages are still awaiting verification, and the guide notes where that is the case. Confirmed so far are a cheeseburger at $13.09, a truffle mushroom burger at $15.49 with 1,280 calories, and the FRRIB sandwich at $17.09 with 1,240 calories, against a section median near $15.29. This guide explains how the burgers are built, what the sandwich range covers, what comes with each plate, and how to customise your order.",
     sections: [
       {
         heading: "How the Burgers Are Built",
-        body: "A burger here is built in layers: a beef patty, a bun, cheese and toppings, with a sauce tying it together. The cheeseburger is the baseline at $13.09, a straightforward plate for anyone who wants the classic without extras. The truffle mushroom burger at $15.49 is the richer option, with 1,280 calories, 49 grams of protein and 100 grams of fat, which shows how much a mushroom and truffle topping can add to a plate. The signature whiskey glaze burger is the best-known name in the section, though its dish details are still being verified, so its price should not be quoted from the hero card alone. Bacon cheeseburgers and a Texas barbecue bacon cheeseburger extend the range further, adding smoked bacon and barbecue flavours to the same basic build. The pattern is consistent: the patty stays the same, and the toppings decide the character.",
+        body: "A burger here is built in layers: a beef patty, a bun, cheese and toppings, with a sauce tying it together. The cheeseburger is the baseline at $13.09, a straightforward plate for anyone who wants the classic without extras. The truffle mushroom burger at $15.49 is the richer option, with 1,280 calories, 49 grams of protein and 100 grams of fat, which shows how much a mushroom and truffle topping can add to a plate. The signature whiskey glaze burger is the best-known name in the section: it costs $15.29 to $18.49 depending on location, with 1,210 calories without a side, 47 grams of protein and 2,840 mg of sodium, topped with hickory-smoked bacon, cheddar, lettuce, tomato, red onion and pickles. The bacon cheeseburger at $14.69 with 970 calories and the Texas barbecue bacon cheeseburger at $16.09 with 1,170 calories extend the range further, adding smoked bacon and barbecue flavours to the same basic build. The pattern is consistent: the patty stays the same, and the toppings decide the character.",
       },
       {
         heading: "The Sandwich Range",
-        body: "Sandwiches cover the non-beef side of the section, and chicken leads the list. The confirmed dish is the FRRIB sandwich at $17.09, served with a whiskey glaze side and carrying 1,240 calories, 46 grams of protein and 170 grams of carbohydrates — a large, filling plate. Beyond it, the range includes a Philly cheesesteak sandwich, a crispy chicken sandwich, a whiskey-glazed chicken sandwich and a bacon ranch chicken sandwich, though the details of those four are still being verified and their dish pages are pending. The structure is the same across the range: a hot filling in a bun or roll, a sauce, and a side. Chicken sandwiches are the natural choice for diners who want something hand-held but lighter than a beef burger, while the cheesesteak is the richest sandwich option.",
+        body: "Sandwiches cover the non-beef side of the section, and chicken leads the list. The FRRIB sandwich at $17.09, served with a whiskey glaze side and carrying 1,240 calories, 46 grams of protein and 170 grams of carbohydrates, is a large, filling plate. The Philly cheesesteak sandwich is now confirmed at $17.29 with 1,200 calories, 52 grams of protein and 79 grams of fat, and the crispy chicken sandwich at $10.39 with 1,020 calories as served with seasoned fries. Two sandwiches are still awaiting verification: the whiskey-glazed chicken sandwich and the bacon ranch chicken sandwich, whose dish pages are pending. The structure is the same across the range: a hot filling in a bun or roll, a sauce, and a side. Chicken sandwiches are the natural choice for diners who want something hand-held but lighter than a beef burger, while the cheesesteak is the richest sandwich option.",
       },
       {
         heading: "What Comes With Each Burger and Sandwich",
@@ -262,7 +262,7 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
       },
       {
         q: "Are some burger details still being verified?",
-        a: "Yes. Seven dish pages in this section, including the whiskey glaze burger, Philly cheesesteak and bacon cheeseburger, are still awaiting verification. Their prices and nutrition will be added once confirmed.",
+        a: "Two dish pages in this section are still awaiting verification: the whiskey-glazed chicken sandwich and the bacon ranch chicken sandwich. Their prices and nutrition will be added once confirmed. The whiskey glaze burger, Philly cheesesteak, bacon cheeseburger and Texas barbecue bacon cheeseburger are now confirmed.",
       },
     ],
     tip: {
@@ -548,7 +548,7 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
   sides: {
     slug: "sides",
     intro:
-      "The TGI Fridays sides menu covers the plates that sit next to the main course, and it matters more than its size suggests, because the side you choose can change a meal by hundreds of calories. Some dish details here are still being verified, so this guide uses the dishes already confirmed plus the general structure of the range; dish pages will be completed as details are checked. Confirmed so far are plain broccoli at $4.09, a house side salad at $4.59, and a Caesar side salad at $4.79, against a section median near $4.09. This guide explains the side categories, what comes with entrees, how to make lighter swaps, and how sides work as standalone orders.",
+      "The TGI Fridays sides menu covers the plates that sit next to the main course, and it matters more than its size suggests, because the side you choose can change a meal by hundreds of calories. Most dish details here are now confirmed, including a basket of breadsticks at $3.69 with 210 calories for six sticks, and a side of sauce, which has no published price because it varies by location. One dish is still awaiting verification: garlic butter broccoli cheese. Confirmed so far are plain broccoli at $4.09, a house side salad at $4.59, and a Caesar side salad at $4.79, against a section median near $4.09. This guide explains the side categories, what comes with entrees, how to make lighter swaps, and how sides work as standalone orders.",
     sections: [
       {
         heading: "Side Categories: From Fries to Salads",
@@ -564,13 +564,13 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
       },
       {
         heading: "Ordering Sides on Their Own",
-        body: "Sides also work as standalone orders, and they are priced accordingly, from $4.09 for plain broccoli to $4.79 for a Caesar side salad. A side on its own suits a light lunch, a snack between meals, or a supplement to a dish that arrived without enough food. They also work as a way to balance a shared table: if one person orders a heavy main and another orders a light one, a shared side of broccoli or a salad can even things out. For groups, the party-tray versions of sides — mashed potatoes, fries, jasmine rice, slaw and garlic broccoli — scale the same dishes up to feed several people, and they are covered in the platters guide. A few side dishes are still awaiting verification, including garlic butter broccoli cheese, the basket of breadsticks and the side of sauce, so their prices and nutrition will be added once confirmed.",
+        body: "Sides also work as standalone orders, and they are priced accordingly, from $3.69 for a basket of breadsticks to $4.79 for a Caesar side salad. A side on its own suits a light lunch, a snack between meals, or a supplement to a dish that arrived without enough food. They also work as a way to balance a shared table: if one person orders a heavy main and another orders a light one, a shared side of broccoli or a salad can even things out. For groups, the party-tray versions of sides — mashed potatoes, fries, jasmine rice, slaw and garlic broccoli — scale the same dishes up to feed several people, and they are covered in the platters guide. One side dish is still awaiting verification — garlic butter broccoli cheese — and the side of sauce has no published price because it varies by location, so those two will be completed once their details are confirmed.",
       },
     ],
     faqs: [
       {
         q: "How much is a side at TGI Fridays?",
-        a: "Confirmed side prices are $4.09 for plain broccoli, $4.59 for a house side salad and $4.79 for a Caesar side salad. Prices vary by franchise location and were checked in November 2026.",
+        a: "Confirmed side prices are $3.69 for a basket of breadsticks, $4.09 for plain broccoli, $4.59 for a house side salad and $4.79 for a Caesar side salad. Prices vary by franchise location and were checked in November 2026.",
       },
       {
         q: "Which side has the fewest calories?",
@@ -586,7 +586,7 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
       },
       {
         q: "Are some side dishes still being verified?",
-        a: "Yes. Garlic butter broccoli cheese, the basket of breadsticks and the side of sauce are still awaiting verification. Their prices and nutrition will be added once confirmed.",
+        a: "Yes. Garlic butter broccoli cheese is still awaiting verification, and the side of sauce has no published price because it varies by location. The basket of breadsticks is now confirmed at $3.69 with 210 calories for six sticks.",
       },
     ],
     tip: {

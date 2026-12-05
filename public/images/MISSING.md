@@ -71,11 +71,11 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/fridaystm-fried-shrimp-party-tray.webp
 - [x] /images/dishes/fridaystm-million-dollar-cobb-party-tray.webp
 - [x] /images/dishes/fridaystm-garlic-bread-sticks-party-tray.webp
-- [ ] /images/dishes/fridaystm-pan-seared-pot-stickers-party-tray.webp
-- [ ] /images/dishes/mega-onion-rings.webp
-- [ ] /images/dishes/garlic-broccoli-party-tray.webp
-- [ ] /images/dishes/mashed-potatoes-party-tray.webp
-- [ ] /images/dishes/fries-party-tray.webp
+- [x] /images/dishes/fridaystm-pan-seared-pot-stickers-party-tray.webp
+- [x] /images/dishes/mega-onion-rings.webp
+- [x] /images/dishes/garlic-broccoli-party-tray.webp
+- [x] /images/dishes/mashed-potatoes-party-tray.webp
+- [x] /images/dishes/fries-party-tray.webp
 - [x] /images/dishes/loud-loaded-nachos-platter.webp
 - [x] /images/dishes/goal-line-platter.webp
 - [x] /images/dishes/traditional-wings.webp
@@ -107,13 +107,13 @@ All photos are placeholders until real, original photos are produced (see spec 0
 - [x] /images/dishes/garlic-butter-broccoli-cheese.webp
 - [x] /images/dishes/basket-of-breadsticks.webp
 - [x] /images/dishes/side-of-sauce.webp
-- [ ] /images/dishes/loaded-mash-potatoes-party-tray.webp
-- [ ] /images/dishes/mozzarella-sticks-platter.webp
-- [ ] /images/dishes/fridaystm-whiskey-glaze-sesame-chicken-strips-platter.webp
-- [ ] /images/dishes/fridaystm-cajun-shrimp-chicken-pasta-party-tray.webp
-- [ ] /images/dishes/fridaystm-crispy-chicken-fingers-party-tray.webp
-- [ ] /images/dishes/fridaystm-hickory-seasoned-grilled-chicken-party-tray.webp
-- [ ] /images/dishes/fridaystm-house-salad-with-chicken-party-tray.webp
+- [x] /images/dishes/loaded-mash-potatoes-party-tray.webp
+- [x] /images/dishes/mozzarella-sticks-platter.webp
+- [x] /images/dishes/fridaystm-whiskey-glaze-sesame-chicken-strips-platter.webp
+- [x] /images/dishes/fridaystm-cajun-shrimp-chicken-pasta-party-tray.webp
+- [x] /images/dishes/fridaystm-crispy-chicken-fingers-party-tray.webp
+- [x] /images/dishes/fridaystm-hickory-seasoned-grilled-chicken-party-tray.webp
+- [x] /images/dishes/fridaystm-house-salad-with-chicken-party-tray.webp
 
 ## Category images (12)
 - [x] /images/categories/fridays-united.webp

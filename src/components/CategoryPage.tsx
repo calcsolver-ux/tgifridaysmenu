@@ -6,7 +6,7 @@ import { Flame } from "@/components/FlameLogo";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PriceNote from "@/components/PriceNote";
 import { DishCardHorizontal } from "@/components/DishCard";
-import DishImage, { CategoryImage } from "@/components/DishImage";
+import { CategoryImage } from "@/components/DishImage";
 import Faq from "@/components/Faq";
 import JsonLd, { breadcrumbJsonLd, itemListJsonLd } from "@/components/JsonLd";
 import { SITE } from "@/data/site";

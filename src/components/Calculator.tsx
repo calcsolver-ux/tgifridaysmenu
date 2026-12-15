@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, Suspense } from "react";
+import { useMemo, useState, Suspense } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { CATEGORIES, DISHES, WING_SAUCES, getDish } from "@/data/menu";
@@ -98,28 +98,21 @@ const CALC_FAQ = [
 
 function CalculatorInner() {
   const searchParams = useSearchParams();
-  const [lines, setLines] = useState<Line[]>([]);
+  // Deep link: ?add=<category>/<slug> pre-adds a dish (initial state, no effect).
+  const [lines, setLines] = useState<Line[]>(() => {
+    const add = searchParams.get("add");
+    if (!add) return [];
+    const [cat, slug] = add.split("/");
+    const dish = cat && slug ? getDish(cat, slug) : undefined;
+    return dish
+      ? [{ id: `${dish.slug}-deeplink`, dish, qty: 1, pieces: 8, sauceSlug: "buffalo", dressing: null }]
+      : [];
+  });
   const [tab, setTab] = useState<string>("all");
   const [query, setQuery] = useState("");
   const [target, setTarget] = useState<number>(2000);
   const [pendingSauce, setPendingSauce] = useState<Record<string, string>>({});
   const [pendingPieces, setPendingPieces] = useState<Record<string, number>>({});
-
-  // Deep link: ?add=<category>/<slug> pre-adds a dish.
-  useEffect(() => {
-    const add = searchParams.get("add");
-    if (!add) return;
-    const [cat, slug] = add.split("/");
-    const dish = cat && slug ? getDish(cat, slug) : undefined;
-    if (dish) {
-      setLines((prev) =>
-        prev.some((l) => l.dish.slug === dish.slug)
-          ? prev
-          : [...prev, { id: `${dish.slug}-${Date.now()}`, dish, qty: 1, pieces: 8, sauceSlug: "buffalo", dressing: null }],
-      );
-    }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [searchParams]);
 
   const visible = useMemo(() => {
     const q = query.trim().toLowerCase();

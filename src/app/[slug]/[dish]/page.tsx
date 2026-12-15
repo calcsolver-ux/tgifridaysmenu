@@ -82,7 +82,7 @@ export async function generateMetadata({
   };
 }
 
-function dishFaqs(dish: Dish, section: Dish[]): { q: string; a: string }[] {
+function dishFaqs(dish: Dish): { q: string; a: string }[] {
   const faqs: { q: string; a: string }[] = [];
   const price = dishPriceLabel(dish);
   faqs.push({
@@ -302,7 +302,7 @@ export default async function DishPage({
         )}
 
         <div>
-          <Faq items={dishFaqs(dish, section)} headingLevel={3} />
+          <Faq items={dishFaqs(dish)} headingLevel={3} />
         </div>
 
         <div className="rounded-xl bg-night px-5 py-5 text-white">

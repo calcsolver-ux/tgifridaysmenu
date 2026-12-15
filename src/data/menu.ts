@@ -5,7 +5,7 @@
 // the competitor site). Unknown figures are null/absent + todo, never guessed.
 // All descriptions are original wording written for this site.
 
-import type { Allergen, CategoryMeta, Dish } from "./types";
+import type { CategoryMeta, Dish } from "./types";
 
 export const CATEGORIES: CategoryMeta[] = [
   {

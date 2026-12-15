@@ -151,7 +151,7 @@ export function CategoryImage({
     return (
       <Image
         src={`/images/categories/${slug}.webp`}
-        alt={name}
+        alt={`TGI Fridays menu — ${name} section`}
         width={1200}
         height={800}
         sizes="(max-width: 1024px) 100vw, 400px"
@@ -182,7 +182,7 @@ export default function DishImage({ slug, name, variant = "card", priority = fal
     return (
       <Image
         src={`/images/dishes/${slug}.webp`}
-        alt={name}
+        alt={`TGI Fridays menu — ${name}`}
         width={1056}
         height={704}
         priority={priority}

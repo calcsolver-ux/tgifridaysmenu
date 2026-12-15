@@ -1,21 +1,23 @@
-// Site-wide constants. Domain / brand / contact are TODO until the user
-// confirms them — placeholders only, never the competitor's details.
+// Site-wide constants. Domain confirmed by the user on 2026-12-15:
+// tgifridaysmenu.co (blogs are served from the cms.tgifridaysmenu.co
+// subdomain — see src/lib/cms.ts and README "Blog / CMS setup").
 
 export const SITE = {
-  /** Placeholder brand until the user confirms the real brand name. */
+  /** Brand name shown in titles, header and schema. */
   brand: "TGI Fridays Menu Guide",
   brandShort: "Fridays Menu Guide",
-  /** Placeholder domain — replace everywhere once confirmed. */
-  domain: "example.com",
-  baseUrl: "https://example.com",
+  /** Production domain (no protocol, no www). */
+  domain: "tgifridaysmenu.co",
+  /** Canonical base URL used for sitemap, canonicals, OG and schema. */
+  baseUrl: "https://tgifridaysmenu.co",
   /** Prices were last checked by the source in this month. Update only on a real re-check. */
   priceChecked: "November 2026",
   /** Official TGI Fridays Guest Relations number (public). */
   guestRelationsPhone: "1-800-374-3297",
-  /** TODO: user to provide our own contact email. */
-  contactEmail: "contact@example.com",
-  /** TODO: user to provide our own trademark/brand contact email. */
-  trademarkEmail: "trademark@example.com",
+  /** Our own contact email on the site domain. */
+  contactEmail: "contact@tgifridaysmenu.co",
+  /** Our own trademark/brand contact email on the site domain. */
+  trademarkEmail: "trademark@tgifridaysmenu.co",
   /** Price-check month used in "last checked" labels. */
   priceCheckedShort: "Nov 2026",
 } as const;

@@ -238,7 +238,7 @@ export const LEGAL_PAGES: LegalPage[] = [
     sections: [
       {
         heading: "Reach This Site",
-        body: "You can reach the team behind this site by email at contact@example.com. Every message is read. Corrections are answered fastest, because they go straight to the person who maintains the page in question. We cannot guarantee a reply time, but we do read everything that comes in.",
+        body: "You can reach the team behind this site by email at contact@tgifridaysmenu.co. Every message is read. Corrections are answered fastest, because they go straight to the person who maintains the page in question. We cannot guarantee a reply time, but we do read everything that comes in.",
       },
       {
         heading: "What to Include",
@@ -250,7 +250,7 @@ export const LEGAL_PAGES: LegalPage[] = [
       },
       {
         heading: "For Brand & Trademark Owners",
-        body: "If you represent a brand or own a trademark and have a concern about content on this site, please email trademark@example.com. Include the page concerned, the material you believe infringes your rights, and how we can reach you. We review trademark enquiries promptly and will remove or correct material where appropriate.",
+        body: "If you represent a brand or own a trademark and have a concern about content on this site, please email trademark@tgifridaysmenu.co. Include the page concerned, the material you believe infringes your rights, and how we can reach you. We review trademark enquiries promptly and will remove or correct material where appropriate.",
       },
       {
         heading: "For Restaurant Matters",
@@ -284,7 +284,7 @@ export const LEGAL_PAGES: LegalPage[] = [
       },
       {
         heading: "Contact",
-        body: "If you have any questions about this privacy policy, or about information you have sent us by email, you can reach us at contact@example.com.",
+        body: "If you have any questions about this privacy policy, or about information you have sent us by email, you can reach us at contact@tgifridaysmenu.co.",
       },
     ],
   },
@@ -350,7 +350,7 @@ export const LEGAL_PAGES: LegalPage[] = [
       },
       {
         heading: "Contact",
-        body: "If you have any questions about these terms, please email us at contact@example.com. For trademark matters, please use trademark@example.com. For anything to do with a restaurant visit, an order, or a gift card, please contact the restaurant directly or call Guest Relations on 1-800-374-3297.",
+        body: "If you have any questions about these terms, please email us at contact@tgifridaysmenu.co. For trademark matters, please use trademark@tgifridaysmenu.co. For anything to do with a restaurant visit, an order, or a gift card, please contact the restaurant directly or call Guest Relations on 1-800-374-3297.",
       },
     ],
   },

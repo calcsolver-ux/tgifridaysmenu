@@ -78,6 +78,14 @@ const HOME_FAQ = [
     a: "Yes — the platters and trays section covers party-size wings, ribs, sliders, salads and sides for groups, with bundles for game days and family meals. Catering orders usually go through ezCater; see the ordering guide for lead times.",
   },
   {
+    q: "What is the TGI Fridays 3 For All deal?",
+    a: "3 For All bundles a starter, an entree and a drink for one set price — from $11.99 at participating locations when last checked. It is one of the best-value ways to order a full meal; see the meal deals page for what is included and confirm the price at your restaurant.",
+  },
+  {
+    q: "Is this the official TGI Fridays website?",
+    a: "No. This is an independent menu guide and is not affiliated with, endorsed by or operated by TGI Fridays. We do not take orders or reservations — for the official site, locations and ordering, use tgifridays.com.",
+  },
+  {
     q: "Can I build my meal and check the calories first?",
     a: "Yes — use our free nutrition calculator to add dishes and see calories, protein, carbs, fat and sodium update live, with allergen flags for your meal before you order.",
   },
@@ -212,6 +220,16 @@ export default function Home() {
                 Nutrition calculator
               </Link>
             </div>
+            <p className="mt-4 text-sm text-muted">
+              Independent guide — not affiliated with TGI Fridays. Prices vary by location.
+            </p>
+            <nav aria-label="On this page" className="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm font-bold">
+              <a href="#prices" className="text-brand hover:underline">Menu prices</a>
+              <a href="#menu" className="text-brand hover:underline">Full menu</a>
+              <a href="#hot-items" className="text-brand hover:underline">Top hot items</a>
+              <a href="#deals" className="text-brand hover:underline">Deals</a>
+              <a href="#faq" className="text-brand hover:underline">FAQs</a>
+            </nav>
             <dl className="mt-8 grid max-w-md grid-cols-3 divide-x divide-border rounded-xl border border-border bg-white text-center">
               <div className="px-3 py-4">
                 <dt className="text-[11px] font-bold uppercase tracking-wide text-muted">Dishes listed</dt>
@@ -261,6 +279,7 @@ export default function Home() {
       </div>
 
       {/* Intro content */}
+      <div id="prices" className="scroll-mt-32">
       <ContentSection eyebrow="Menu guide" heading="TGI Fridays Menu Prices at a Glance">
         <p>
           TGI Fridays built its name on big, shareable starters and sweet whiskey glazes, and the current menu still
@@ -283,6 +302,7 @@ export default function Home() {
           cover the whole menu in one place.
         </p>
       </ContentSection>
+      </div>
 
       {/* Category price table */}
       <section className="mx-auto max-w-7xl px-4 pb-4 sm:px-6 lg:px-8">
@@ -495,7 +515,7 @@ export default function Home() {
       </div>
 
       {/* Top hot items */}
-      <section className="border-y border-border bg-surface">
+      <section id="hot-items" className="scroll-mt-32 border-y border-border bg-surface">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
           <p className="text-xs font-bold uppercase tracking-[0.08em] text-brand">Top hot items</p>
           <h2 className="mt-1 text-3xl font-extrabold text-ink sm:text-4xl">The Dishes Everyone Orders</h2>
@@ -630,13 +650,14 @@ export default function Home() {
       </section>
 
       {/* Deals */}
-      <section className="border-y border-border bg-surface">
+      <section id="deals" className="scroll-mt-32 border-y border-border bg-surface">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
           <p className="text-xs font-bold uppercase tracking-[0.08em] text-brand">Save money</p>
           <h2 className="mt-1 text-3xl font-extrabold text-ink">TGI Fridays Deals, Meal Deals &amp; Savings</h2>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-body">
             The best value on the menu rarely comes from ordering mains one by one. Meal deals bundle an entree with
-            sides, family packs feed a table for less per head, and happy hour cuts selected cocktails to $5 where it
+            sides — the 3 For All deal pairs a starter, entree and drink from $11.99 at participating locations —
+            family packs feed a table for less per head, and happy hour cuts selected cocktails to $5 where it
             runs. Deals are set by each franchise, so treat every offer below as &ldquo;participating locations&rdquo;
             until your restaurant confirms it.
           </p>
@@ -732,7 +753,7 @@ export default function Home() {
       </section>
 
       {/* FAQ */}
-      <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6 lg:px-8">
+      <section id="faq" className="mx-auto max-w-3xl scroll-mt-32 px-4 py-12 sm:px-6 lg:px-8">
         <Faq items={HOME_FAQ} />
         <p className="mt-4 text-center">
           <Link href="/faq" className="font-bold text-brand hover:underline">

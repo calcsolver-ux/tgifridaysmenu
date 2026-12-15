@@ -99,7 +99,7 @@ const DEAL_CARDS = [
   {
     title: "Family & Group Bundles",
     body: "GameDay packs from $16.99 and larger bundles up to $94.29 feed a whole table — wings, ribs, sliders and sides together.",
-    href: "/tgi-fridays-family-meals",
+    href: "/blog/tgi-fridays-family-meals",
     label: "See family meals",
   },
 ];

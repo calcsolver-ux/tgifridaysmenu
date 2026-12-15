@@ -324,7 +324,7 @@ export default async function DishPage({
             <ul className="mt-3 space-y-2">
               {relatedGuides.map((g) => (
                 <li key={g}>
-                  <Link href={`/${g}`} className="font-semibold text-brand hover:underline">
+                  <Link href={`/blog/${g}`} className="font-semibold text-brand hover:underline">
                     {g.replace(/-/g, " ")} →
                   </Link>
                 </li>

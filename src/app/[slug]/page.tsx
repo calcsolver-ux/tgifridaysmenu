@@ -11,6 +11,7 @@ export async function generateStaticParams() {
   const slugs = [
     ...CATEGORIES.map((c) => c.slug),
     ...LEGAL_PAGES.map((l) => l.slug),
+    "tgi-fridays-happy-hour-menu-price", // standalone page in legal.ts
   ];
   return slugs.map((slug) => ({ slug }));
 }

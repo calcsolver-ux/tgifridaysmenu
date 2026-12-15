@@ -69,10 +69,19 @@ function priceAllergenRows(categorySlug: string) {
   return dishesByCategory(categorySlug)
     .filter((d) => d.prices.length > 0 || d.allergens.length > 0)
     .map((d) => [
-      d.name,
+      <Link key="name" href={`/${d.category}/${d.slug}`} className="font-semibold text-brand hover:underline">
+        {d.name}
+      </Link>,
       dishPriceLabel(d) ?? "Varies",
       d.allergens.length > 0 ? d.allergens.join(", ") : "—",
       d.allergenSource === "official" ? "Official" : d.allergenSource === "estimated" ? "Estimated*" : "—",
+      <Link
+        key="details"
+        href={`/${d.category}/${d.slug}`}
+        className="inline-flex min-h-9 items-center rounded-lg bg-night px-3 py-1.5 text-xs font-bold text-white hover:bg-brand"
+      >
+        Details
+      </Link>,
     ]);
 }
 
@@ -118,20 +127,20 @@ export default function AllergenMenuPage() {
           <>
             <h3 className="mt-6 text-xl font-bold text-ink">Popular Appetizers and Their Allergens</h3>
             <SectionTable
-              table={{ headers: ["Dish", "Price", "Allergens", "Source"], rows: appetizers }}
+              table={{ headers: ["Dish", "Price", "Allergens", "Source", "Details"], rows: appetizers }}
             />
           </>
         )}
         {burgers.length > 0 && (
           <>
             <h3 className="mt-6 text-xl font-bold text-ink">Burgers and Sandwiches</h3>
-            <SectionTable table={{ headers: ["Dish", "Price", "Allergens", "Source"], rows: burgers }} />
+            <SectionTable table={{ headers: ["Dish", "Price", "Allergens", "Source", "Details"], rows: burgers }} />
           </>
         )}
         {desserts.length > 0 && (
           <>
             <h3 className="mt-6 text-xl font-bold text-ink">Desserts</h3>
-            <SectionTable table={{ headers: ["Dish", "Price", "Allergens", "Source"], rows: desserts }} />
+            <SectionTable table={{ headers: ["Dish", "Price", "Allergens", "Source", "Details"], rows: desserts }} />
           </>
         )}
         <p className="mt-3 text-sm text-muted">

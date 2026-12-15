@@ -1,4 +1,4 @@
-export function SectionTable({ table }: { table: { headers: string[]; rows: string[][] } }) {
+export function SectionTable({ table }: { table: { headers: string[]; rows: React.ReactNode[][] } }) {
   return (
     <div className="mt-3 overflow-x-auto rounded-lg border border-border">
       <table className="w-full text-left text-[15px]">

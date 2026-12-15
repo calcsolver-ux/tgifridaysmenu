@@ -57,5 +57,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: l.slug === "faq" ? 0.8 : 0.5,
     });
   }
+  entries.push({
+    url: `${SITE.baseUrl}/tgi-fridays-happy-hour-menu-price`,
+    lastModified,
+    changeFrequency: "monthly",
+    priority: 0.5,
+  });
   return entries;
 }

@@ -1,0 +1,107 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import Image from "next/image";
+import { getCmsPost, getCmsPosts } from "@/lib/cms";
+import Breadcrumbs from "@/components/Breadcrumbs";
+import JsonLd, { breadcrumbJsonLd, articleJsonLd } from "@/components/JsonLd";
+import { fitTitle, fitDescription } from "@/lib/seo";
+import { SITE } from "@/data/site";
+
+// Posts come from the CMS (cms.tgifridaysmenu.co) and are cached for
+// minutes, so a newly published post gets its page automatically —
+// generateStaticParams covers known posts, dynamic params cover new ones.
+export async function generateStaticParams() {
+  const posts = await getCmsPosts();
+  // Cache Components requires at least one result for build validation;
+  // the placeholder renders the 404 page until the CMS has real posts.
+  if (posts.length === 0) return [{ slug: "coming-soon" }];
+  return posts.map((p) => ({ slug: p.slug }));
+}
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}): Promise<Metadata> {
+  const { slug } = await params;
+  const post = await getCmsPost(slug);
+  if (!post) return { title: "Post not found" };
+  const title =
+    post.title.length > 60
+      ? fitTitle(`${post.title.split(":")[0]} | TGI Fridays Menu Guide`)
+      : fitTitle(post.title);
+  return {
+    title,
+    description: fitDescription(post.excerpt || post.title),
+    alternates: { canonical: `${SITE.baseUrl}/blog/${post.slug}` },
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description: post.excerpt,
+      url: `${SITE.baseUrl}/blog/${post.slug}`,
+      publishedTime: post.datePublished,
+      modifiedTime: post.dateModified,
+      images: post.imageUrl ? [{ url: post.imageUrl, alt: post.imageAlt ?? post.title }] : undefined,
+    },
+  };
+}
+
+function formatDate(iso: string): string {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime())
+    ? iso
+    : d.toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" });
+}
+
+export default async function BlogPostPage({
+  params,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const { slug } = await params;
+  const post = await getCmsPost(slug);
+  if (!post) notFound();
+
+  return (
+    <article className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:px-8">
+      <JsonLd
+        data={breadcrumbJsonLd([
+          { name: "Home", item: `${SITE.baseUrl}/` },
+          { name: "Blog", item: `${SITE.baseUrl}/blog` },
+          { name: post.title, item: `${SITE.baseUrl}/blog/${post.slug}` },
+        ])}
+      />
+      <JsonLd
+        data={articleJsonLd({
+          headline: post.title,
+          datePublished: post.datePublished,
+          dateModified: post.dateModified,
+          image: post.imageUrl ?? `${SITE.baseUrl}/images/og-default.jpg`,
+          url: `${SITE.baseUrl}/blog/${post.slug}`,
+        })}
+      />
+      <Breadcrumbs
+        items={[{ label: "Home", href: "/" }, { label: "Blog", href: "/blog" }, { label: post.title }]}
+      />
+      {post.imageUrl && (
+        <div className="mt-6 overflow-hidden rounded-xl border border-border">
+          <Image
+            src={post.imageUrl}
+            alt={post.imageAlt ?? post.title}
+            width={1200}
+            height={675}
+            sizes="(max-width: 768px) 100vw, 768px"
+            className="aspect-[16/9] w-full object-cover"
+          />
+        </div>
+      )}
+      <h1 className="mt-6 text-4xl font-extrabold leading-tight text-ink">{post.title}</h1>
+      <p className="mt-3 text-sm text-muted">
+        Published {formatDate(post.datePublished)} · Updated {formatDate(post.dateModified)}
+      </p>
+      {post.excerpt && <p className="mt-4 text-lg leading-relaxed text-body">{post.excerpt}</p>}
+      {/* CMS content is sanitized in src/lib/cms.ts before rendering. */}
+      <div className="cms-content mt-6" dangerouslySetInnerHTML={{ __html: post.contentHtml }} />
+    </article>
+  );
+}

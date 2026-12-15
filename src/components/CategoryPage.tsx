@@ -102,7 +102,7 @@ export default function CategoryPage({ slug }: { slug: string }) {
               <ul className="mt-3 space-y-2">
                 {guides.map((g) => (
                   <li key={g}>
-                    <Link href={`/${g}`} className="font-semibold text-brand hover:underline">
+                    <Link href={`/blog/${g}`} className="font-semibold text-brand hover:underline">
                       {g.replace(/-/g, " ")}
                     </Link>
                   </li>

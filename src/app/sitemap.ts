@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import type { MetadataRoute } from "next";
 import { CATEGORIES, DISHES } from "@/data/menu";
-import { POSTS } from "@/data/guides";
 import { LEGAL_PAGES } from "@/data/legal";
 import { SITE } from "@/data/site";
 
@@ -9,6 +8,8 @@ export const metadata: Metadata = {
   title: "Sitemap",
 };
 
+// Blog post URLs are NOT listed here — they are generated dynamically
+// from the CMS in /sitemap-blogs.xml (referenced from robots.txt).
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date("2026-12-05");
   const entries: MetadataRoute.Sitemap = [
@@ -48,14 +49,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly",
     priority: 0.8,
   });
-  for (const p of POSTS) {
-    entries.push({
-      url: `${SITE.baseUrl}/${p.slug}`,
-      lastModified: new Date(p.dateModified),
-      changeFrequency: "monthly",
-      priority: 0.6,
-    });
-  }
   for (const l of LEGAL_PAGES) {
     entries.push({
       url: `${SITE.baseUrl}/${l.slug}`,
@@ -64,11 +57,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: l.slug === "faq" ? 0.8 : 0.5,
     });
   }
-  entries.push({
-    url: `${SITE.baseUrl}/tgi-fridays-happy-hour-menu-price`,
-    lastModified,
-    changeFrequency: "monthly",
-    priority: 0.5,
-  });
   return entries;
 }

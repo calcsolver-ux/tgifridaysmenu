@@ -86,25 +86,6 @@ export interface CategoryContent {
   relatedGuides?: string[];
 }
 
-export interface PostSection {
-  heading?: string;
-  body?: string;
-  list?: string[];
-  table?: { headers: string[]; rows: string[][] };
-}
-
-export interface Post {
-  slug: string;
-  title: string;
-  datePublished: string; // YYYY-MM-DD
-  dateModified: string; // YYYY-MM-DD
-  excerpt: string;
-  sections: PostSection[];
-  faqs: { q: string; a: string }[];
-  /** Dish slugs (category/dish) or category slugs this post discusses. */
-  relatedLinks?: { label: string; href: string }[];
-}
-
 export interface LegalPage {
   slug: string;
   title: string;

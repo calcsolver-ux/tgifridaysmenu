@@ -10,6 +10,6 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/wp-admin/"],
       },
     ],
-    sitemap: `${SITE.baseUrl}/sitemap.xml`,
+    sitemap: [`${SITE.baseUrl}/sitemap.xml`, `${SITE.baseUrl}/sitemap-blogs.xml`],
   };
 }

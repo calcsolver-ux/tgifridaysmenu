@@ -42,3 +42,63 @@ body {
   background: var(--color-brand);
   color: #fff;
 }
+
+/* Blog post body rendered from CMS HTML (src/lib/cms.ts sanitizes it). */
+.cms-content {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--color-body);
+}
+.cms-content > * + * {
+  margin-top: 1rem;
+}
+.cms-content h2 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-ink);
+  margin-top: 2rem;
+}
+.cms-content h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-top: 1.5rem;
+}
+.cms-content a {
+  color: var(--color-brand-dark);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.cms-content ul,
+.cms-content ol {
+  padding-left: 1.25rem;
+}
+.cms-content ul {
+  list-style: disc;
+}
+.cms-content ol {
+  list-style: decimal;
+}
+.cms-content img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+}
+.cms-content table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+.cms-content th,
+.cms-content td {
+  border: 1px solid var(--color-border);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+}
+.cms-content blockquote {
+  border-left: 4px solid var(--color-brand);
+  padding-left: 1rem;
+  font-style: italic;
+}

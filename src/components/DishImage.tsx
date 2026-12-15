@@ -138,23 +138,6 @@ export const AVAILABLE_CATEGORY_PHOTOS: ReadonlySet<string> = new Set<string>([
   "sides",
 ]);
 
-/** Blog post heroes: /images/blog/<slug>.webp (1600x900). */
-export const AVAILABLE_BLOG_PHOTOS: ReadonlySet<string> = new Set<string>([
-  "does-tgi-fridays-have-a-kids-menu",
-  "lowest-calorie-meals-at-tgi-fridays",
-  "tgi-fridays-boneless-wings",
-  "tgi-fridays-catering-menu",
-  "tgi-fridays-family-meals",
-  "tgi-fridays-happy-hour-times-deals",
-  "tgi-fridays-loaded-potato-skins",
-  "tgi-fridays-mozzarella-sticks",
-  "tgi-fridays-vegetarian-menu",
-  "tgi-fridays-whiskey-glazed-ribs",
-  "what-does-tgi-fridays-mean",
-  "what-happened-to-tgi-fridays",
-  "who-owns-tgi-fridays",
-]);
-
 export function CategoryImage({
   slug,
   name,
@@ -177,20 +160,6 @@ export function CategoryImage({
     );
   }
   return <DishImage slug={fallbackSlug} name={name} variant="card" />;
-}
-
-export function BlogImage({ slug, name }: { slug: string; name: string }) {
-  if (!AVAILABLE_BLOG_PHOTOS.has(slug)) return null;
-  return (
-    <Image
-      src={`/images/blog/${slug}.webp`}
-      alt={name}
-      width={1600}
-      height={900}
-      sizes="(max-width: 768px) 100vw, 768px"
-      className="aspect-[16/9] w-full rounded-xl object-cover"
-    />
-  );
 }
 
 interface DishImageProps {

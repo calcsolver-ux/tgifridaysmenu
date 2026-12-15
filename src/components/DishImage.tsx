@@ -2,7 +2,7 @@ import Image from "next/image";
 import { Flame } from "./FlameLogo";
 
 /**
- * Dish photo. Real photos do not exist yet (see public/images/MISSING.md),
+ * Dish photo. Real photos do not exist yet (see docs/images/MISSING.md),
  * so every dish renders the styled placeholder: surface background, flame
  * glyph and dish name — never a broken image, never a competitor photo.
  * When a real photo is added to /public/images/dishes/<slug>.webp, add the

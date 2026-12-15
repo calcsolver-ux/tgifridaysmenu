@@ -30,7 +30,13 @@ server needed:
    into your hosting **`public_html`** folder — via the hosting file
    manager (upload a zip of the contents and extract it there) or FTP.
 3. That's it. Folder URLs (`/apps/`, `/blog/<slug>/`) are served by
-   Apache directly; no rewrite rules are needed.
+   Apache directly. The build also copies `public/.htaccess` into
+   `out/` — it forces HTTPS + non-www, wires the custom 404 page, and
+   sets compression/cache headers. **Before uploading, make sure SSL
+   is active on the domain** (cPanel: SSL/TLS Status → run AutoSSL),
+   otherwise the HTTPS redirect will break the site. Some file
+   managers hide dotfiles — enable "Show Hidden Files" to confirm
+   `.htaccess` landed in `public_html`.
 
 ### Honest limits of the static export
 

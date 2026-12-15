@@ -13,22 +13,55 @@ npm install
 npm run dev     # http://localhost:3000
 npm run lint
 npx tsc --noEmit
-npm run build
+npm run build   # static export -> out/
 ```
+
+## Deploy (shared hosting)
+
+The site is a **static export** (`output: "export"` in
+`next.config.ts`), so it runs on any shared hosting — no Node.js
+server needed:
+
+1. Run `npm run build`. This creates an **`out/`** folder containing
+   plain HTML/CSS/JS (one folder per page, e.g.
+   `out/apps/mozzarella-sticks/index.html`), plus `sitemap.xml`,
+   `sitemap-blogs.xml`, `robots.txt` and all images.
+2. Upload the **contents** of `out/` (not the `out` folder itself)
+   into your hosting **`public_html`** folder — via the hosting file
+   manager (upload a zip of the contents and extract it there) or FTP.
+3. That's it. Folder URLs (`/apps/`, `/blog/<slug>/`) are served by
+   Apache directly; no rewrite rules are needed.
+
+### Honest limits of the static export
+
+- Blog posts are fetched from the CMS **at build time** and baked
+  into the HTML. Publishing a new post in WordPress does **not**
+  change the live site by itself: run `npm run build` again and
+  re-upload `out/` (or at least the changed files) to make the new
+  post appear.
+- `sitemap-blogs.xml` is likewise generated at build time from
+  whatever the CMS returns then; it refreshes on the next build.
+- If the CMS is unreachable during a build, the build still succeeds:
+  the blog shows its empty state and `sitemap-blogs.xml` contains
+  only the `/blog/` entry. Rebuild once the CMS is live to bake the
+  posts in.
+- Images are served as-is (`images.unoptimized`) because there is no
+  image-optimization server on shared hosting.
 
 ## Blog / CMS setup
 
 Blog posts are **not** stored in this repo. They are published in a CMS at
 **cms.tgifridaysmenu.co** and rendered on the main domain:
 
-- Blog index: `https://tgifridaysmenu.co/blog`
-- Post page: `https://tgifridaysmenu.co/blog/<slug>`
-- Blog sitemap: `https://tgifridaysmenu.co/sitemap-blogs.xml` — generated
-  dynamically from the CMS and referenced from `robots.txt` next to the
-  main `/sitemap.xml`. A newly published post appears on the index, gets
-  its page, and enters `sitemap-blogs.xml` automatically within a few
-  minutes (fetches are cached with `cacheLife("minutes")`) — no rebuild
-  or redeploy needed.
+- Blog index: `https://tgifridaysmenu.co/blog/`
+- Post page: `https://tgifridaysmenu.co/blog/<slug>/`
+- Blog sitemap: `https://tgifridaysmenu.co/sitemap-blogs.xml` —
+  generated from the CMS **at build time** into `out/sitemap-blogs.xml`
+  and referenced from `robots.txt` next to the main `/sitemap.xml`.
+  Because the site is a static export for shared hosting, a newly
+  published post appears on the index, gets its page, and enters
+  `sitemap-blogs.xml` only after the next `npm run build` and
+  re-upload of `out/` (see "Deploy (shared hosting)" above).
 
 ### What the CMS must provide
 
@@ -45,8 +78,9 @@ enabled** on the CMS subdomain:
 5. To change the CMS origin (e.g. staging), set the `CMS_BASE_URL`
    environment variable; the default is `https://cms.tgifridaysmenu.co`.
 
-Until the CMS is live, the blog index shows a graceful empty state and
-`sitemap-blogs.xml` contains only the `/blog` entry — nothing breaks.
+Until the CMS is live, builds still succeed: the blog index shows a
+graceful empty state and `sitemap-blogs.xml` contains only the
+`/blog/` entry — nothing breaks.
 (Checked 2026-12-15: the subdomain did not resolve/serve publicly yet.)
 
 ### Keep the CMS subdomain out of search indexes
@@ -73,7 +107,7 @@ main domain instead), configure the CMS itself:
 
 The previous static blog posts were removed from this repo on
 2026-12-15. Internal links (homepage, category "Related Guides") now
-point at `/blog/<slug>`, so re-publish these guides in the CMS with the
+point at `/blog/<slug>/`, so re-publish these guides in the CMS with the
 **same slugs** to restore them:
 
 - `tgi-fridays-vegetarian-menu`

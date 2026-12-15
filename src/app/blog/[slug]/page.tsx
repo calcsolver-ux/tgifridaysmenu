@@ -1,19 +1,23 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Image from "next/image";
+import Link from "next/link";
 import { getCmsPost, getCmsPosts } from "@/lib/cms";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import JsonLd, { breadcrumbJsonLd, articleJsonLd } from "@/components/JsonLd";
 import { fitTitle, fitDescription } from "@/lib/seo";
 import { SITE } from "@/data/site";
 
-// Posts come from the CMS (cms.tgifridaysmenu.co) and are cached for
-// minutes, so a newly published post gets its page automatically —
-// generateStaticParams covers known posts, dynamic params cover new ones.
+// Static export: post pages are generated at build time from whatever
+// the CMS returns then. A post published later needs a rebuild +
+// re-upload of out/ before its page exists on the live site.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   const posts = await getCmsPosts();
-  // Cache Components requires at least one result for build validation;
-  // the placeholder renders the 404 page until the CMS has real posts.
+  // Next.js static export requires at least one generated route, so
+  // while the CMS returns no posts we generate a single noindexed
+  // "coming-soon" placeholder page instead of failing the build.
   if (posts.length === 0) return [{ slug: "coming-soon" }];
   return posts.map((p) => ({ slug: p.slug }));
 }
@@ -25,7 +29,11 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = await getCmsPost(slug);
-  if (!post) return { title: "Post not found" };
+  if (!post) {
+    return slug === "coming-soon"
+      ? { title: "Guides Coming Soon", robots: { index: false, follow: true } }
+      : { title: "Post not found" };
+  }
   const title =
     post.title.length > 60
       ? fitTitle(`${post.title.split(":")[0]} | TGI Fridays Menu Guide`)
@@ -33,12 +41,12 @@ export async function generateMetadata({
   return {
     title,
     description: fitDescription(post.excerpt || post.title),
-    alternates: { canonical: `${SITE.baseUrl}/blog/${post.slug}` },
+    alternates: { canonical: `${SITE.baseUrl}/blog/${post.slug}/` },
     openGraph: {
       type: "article",
       title: post.title,
       description: post.excerpt,
-      url: `${SITE.baseUrl}/blog/${post.slug}`,
+      url: `${SITE.baseUrl}/blog/${post.slug}/`,
       publishedTime: post.datePublished,
       modifiedTime: post.dateModified,
       images: post.imageUrl ? [{ url: post.imageUrl, alt: post.imageAlt ?? post.title }] : undefined,
@@ -60,15 +68,34 @@ export default async function BlogPostPage({
 }) {
   const { slug } = await params;
   const post = await getCmsPost(slug);
-  if (!post) notFound();
+  if (!post) {
+    // Placeholder generated only while the CMS has no posts (see
+    // generateStaticParams). It disappears once real posts are baked in.
+    if (slug !== "coming-soon") notFound();
+    return (
+      <article className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:px-8">
+        <Breadcrumbs
+          items={[{ label: "Home", href: "/" }, { label: "Blog", href: "/blog" }, { label: "Coming soon" }]}
+        />
+        <h1 className="mt-6 text-4xl font-extrabold leading-tight text-ink">Guides coming soon</h1>
+        <p className="mt-4 text-base leading-relaxed text-body">
+          Our menu guides are being prepared. In the meantime, browse the{" "}
+          <Link href="/#menu" className="font-semibold text-brand hover:underline">
+            full menu with prices
+          </Link>
+          .
+        </p>
+      </article>
+    );
+  }
 
   return (
     <article className="mx-auto max-w-3xl px-4 py-8 sm:px-6 lg:px-8">
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", item: `${SITE.baseUrl}/` },
-          { name: "Blog", item: `${SITE.baseUrl}/blog` },
-          { name: post.title, item: `${SITE.baseUrl}/blog/${post.slug}` },
+          { name: "Blog", item: `${SITE.baseUrl}/blog/` },
+          { name: post.title, item: `${SITE.baseUrl}/blog/${post.slug}/` },
         ])}
       />
       <JsonLd
@@ -77,7 +104,7 @@ export default async function BlogPostPage({
           datePublished: post.datePublished,
           dateModified: post.dateModified,
           image: post.imageUrl ?? `${SITE.baseUrl}/images/og-default.jpg`,
-          url: `${SITE.baseUrl}/blog/${post.slug}`,
+          url: `${SITE.baseUrl}/blog/${post.slug}/`,
         })}
       />
       <Breadcrumbs

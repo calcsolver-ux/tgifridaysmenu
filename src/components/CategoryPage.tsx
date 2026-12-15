@@ -36,12 +36,12 @@ export default function CategoryPage({ slug }: { slug: string }) {
         data={breadcrumbJsonLd([
           { name: "Home", item: `${SITE.baseUrl}/` },
           { name: "Menu", item: `${SITE.baseUrl}/#menu` },
-          { name: meta.name, item: `${SITE.baseUrl}/${slug}` },
+          { name: meta.name, item: `${SITE.baseUrl}/${slug}/` },
         ])}
       />
       <JsonLd
         data={itemListJsonLd(
-          dishes.map((d) => ({ name: d.name, url: `${SITE.baseUrl}/${d.category}/${d.slug}` })),
+          dishes.map((d) => ({ name: d.name, url: `${SITE.baseUrl}/${d.category}/${d.slug}/` })),
         )}
       />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Menu", href: "/#menu" }, { label: meta.name }]} />

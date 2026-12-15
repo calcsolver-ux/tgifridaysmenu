@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: "TGI Fridays Guides & Blog: Menus, Prices & Tips 2026",
   description:
     "Guides to the TGI Fridays menu: vegetarian options, family meals, catering, happy hour, lowest-calorie picks and the story of the brand.",
-  alternates: { canonical: `${SITE.baseUrl}/blog` },
+  alternates: { canonical: `${SITE.baseUrl}/blog/` },
 };
 
 function formatDate(iso: string): string {

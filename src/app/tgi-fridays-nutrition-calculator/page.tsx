@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   description: fitDescription(
     "Add dishes to build your TGI Fridays meal and see calories, protein, carbs, fat and sodium update live. Free, no sign-up needed.",
   ),
-  alternates: { canonical: `${SITE.baseUrl}/tgi-fridays-nutrition-calculator` },
+  alternates: { canonical: `${SITE.baseUrl}/tgi-fridays-nutrition-calculator/` },
 };
 
 export default function NutritionCalculatorPage() {
@@ -19,7 +19,7 @@ export default function NutritionCalculatorPage() {
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", item: `${SITE.baseUrl}/` },
-          { name: "Nutrition Calculator", item: `${SITE.baseUrl}/tgi-fridays-nutrition-calculator` },
+          { name: "Nutrition Calculator", item: `${SITE.baseUrl}/tgi-fridays-nutrition-calculator/` },
         ])}
       />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Nutrition Calculator" }]} />

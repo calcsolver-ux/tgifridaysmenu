@@ -78,7 +78,7 @@ export async function generateMetadata({
   return {
     title,
     description,
-    alternates: { canonical: `${SITE.baseUrl}/${category}/${slug}` },
+    alternates: { canonical: `${SITE.baseUrl}/${category}/${slug}/` },
   };
 }
 
@@ -163,8 +163,8 @@ export default async function DishPage({
         data={breadcrumbJsonLd([
           { name: "Home", item: `${SITE.baseUrl}/` },
           { name: "Menu", item: `${SITE.baseUrl}/#menu` },
-          { name: cat?.name ?? category, item: `${SITE.baseUrl}/${category}` },
-          { name: dish.name, item: `${SITE.baseUrl}/${category}/${slug}` },
+          { name: cat?.name ?? category, item: `${SITE.baseUrl}/${category}/` },
+          { name: dish.name, item: `${SITE.baseUrl}/${category}/${slug}/` },
         ])}
       />
       <Breadcrumbs

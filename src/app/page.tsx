@@ -184,7 +184,7 @@ export default function Home() {
       <JsonLd data={faqJsonLd(HOME_FAQ)} />
       <JsonLd
         data={itemListJsonLd(
-          CATEGORIES.map((c) => ({ name: c.title, url: `${SITE.baseUrl}/${c.slug}` })),
+          CATEGORIES.map((c) => ({ name: c.title, url: `${SITE.baseUrl}/${c.slug}/` })),
         )}
       />
 

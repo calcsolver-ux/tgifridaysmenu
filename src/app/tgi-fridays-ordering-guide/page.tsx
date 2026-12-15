@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description: fitDescription(
     "How to order from TGI Fridays: online, app, pickup, curbside, delivery and phone. Cancellation rules, delivery fees, Fridays Rewards and fixing order problems.",
   ),
-  alternates: { canonical: `${SITE.baseUrl}/tgi-fridays-ordering-guide` },
+  alternates: { canonical: `${SITE.baseUrl}/tgi-fridays-ordering-guide/` },
 };
 
 const ORDER_FAQ = [
@@ -44,7 +44,7 @@ export default function OrderingGuidePage() {
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", item: `${SITE.baseUrl}/` },
-          { name: "Ordering Guide", item: `${SITE.baseUrl}/tgi-fridays-ordering-guide` },
+          { name: "Ordering Guide", item: `${SITE.baseUrl}/tgi-fridays-ordering-guide/` },
         ])}
       />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Ordering Guide" }]} />

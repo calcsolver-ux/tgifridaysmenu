@@ -13,7 +13,7 @@ export default function LegalPageView({ page }: { page: LegalPage }) {
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", item: `${SITE.baseUrl}/` },
-          { name: page.title, item: `${SITE.baseUrl}/${page.slug}` },
+          { name: page.title, item: `${SITE.baseUrl}/${page.slug}/` },
         ])}
       />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: page.title }]} />

@@ -8,11 +8,11 @@
 // a graceful empty state until the CMS is live. See README "Blog / CMS
 // setup" for exactly what to configure on the CMS side.
 //
-// Freshness: fetches are cached with cacheLife("minutes"), so a newly
-// published post appears on /blog, its /blog/<slug> page and
-// /sitemap-blogs.xml within a few minutes — no rebuild or redeploy.
-
-import { cacheLife } from "next/cache";
+// The site is a static export (output: "export"), so posts are fetched
+// at BUILD time and baked into the HTML in out/. Publishing a post in
+// the CMS does not change the live site by itself: run `npm run build`
+// again and re-upload out/ to make the new post (and its
+// sitemap-blogs.xml entry) appear. See README "Deploy (shared hosting)".
 
 /** Single config point for the CMS origin. Override with CMS_BASE_URL env. */
 export const CMS_BASE_URL = (
@@ -123,16 +123,12 @@ async function fetchWpPosts(query: string): Promise<CmsPost[]> {
 
 /** All published posts, newest first. Empty until the CMS is live. */
 export async function getCmsPosts(): Promise<CmsPost[]> {
-  "use cache";
-  cacheLife("minutes");
   const posts = await fetchWpPosts("");
   return posts.sort((a, b) => (a.datePublished < b.datePublished ? 1 : -1));
 }
 
 /** One published post by slug, or null. */
 export async function getCmsPost(slug: string): Promise<CmsPost | null> {
-  "use cache";
-  cacheLife("minutes");
   const posts = await fetchWpPosts(`&slug=${encodeURIComponent(slug)}`);
   return posts[0] ?? null;
 }

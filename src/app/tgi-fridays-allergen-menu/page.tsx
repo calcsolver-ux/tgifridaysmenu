@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   description: fitDescription(
     "Every TGI Fridays dish with its price and allergens from the official February 2026 guide. Nine allergen categories, dairy-free and gluten-sensitive options explained.",
   ),
-  alternates: { canonical: `${SITE.baseUrl}/tgi-fridays-allergen-menu` },
+  alternates: { canonical: `${SITE.baseUrl}/tgi-fridays-allergen-menu/` },
 };
 
 const ALLERGEN_DEFS: { name: string; definition: string }[] = [
@@ -96,7 +96,7 @@ export default function AllergenMenuPage() {
       <JsonLd
         data={breadcrumbJsonLd([
           { name: "Home", item: `${SITE.baseUrl}/` },
-          { name: "Allergen Menu", item: `${SITE.baseUrl}/tgi-fridays-allergen-menu` },
+          { name: "Allergen Menu", item: `${SITE.baseUrl}/tgi-fridays-allergen-menu/` },
         ])}
       />
       <Breadcrumbs items={[{ label: "Home", href: "/" }, { label: "Allergen Menu" }]} />

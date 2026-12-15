@@ -26,7 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     const description = fitDescription(
       `See every ${category.name} dish with 2026 prices, calories and allergens. Compare the full ${category.name} menu and find the best pick for your table.`,
     );
-    return { title, description, alternates: { canonical: `${SITE.baseUrl}/${slug}` } };
+    return { title, description, alternates: { canonical: `${SITE.baseUrl}/${slug}/` } };
   }
   const legal = getLegalPage(slug);
   if (legal) {
@@ -40,7 +40,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: fitDescription(
         legal.intro ?? `${legal.title} — ${SITE.brand}. Independent guide, not affiliated with TGI Fridays.`,
       ),
-      alternates: { canonical: `${SITE.baseUrl}/${slug}` },
+      alternates: { canonical: `${SITE.baseUrl}/${slug}/` },
     };
   }
   return { title: "Page not found" };

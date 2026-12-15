@@ -6,6 +6,9 @@ import { SITE } from "@/data/site";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.baseUrl),
+  verification: {
+    google: "EsmROM2oA6n0Ia69YWX4ADMMX3YBZEhx124xcPdIqZE",
+  },
   title: "TGI Fridays Menu With Prices 2026 | Full Menu Guide",
   description:
     "Browse the full TGI Fridays menu with 2026 prices, calories and allergens for every dish. Build your meal with our free nutrition calculator.",
